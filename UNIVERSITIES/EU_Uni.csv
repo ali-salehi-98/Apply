@@ -1,7 +1,7 @@
-University,Country,Total Supervisors,Professors,Dr,Department / Doctoral School / Route,MSc Requirement & Equivalence,Funding / Salary Available,Priority,Key Deadlines,Relevant Research Areas,Notes & Source
-Ruprecht Karls University Heidelberg,Germany,0,0,0,,MSc required,,High,,,MSRT 2027 Group A (Excellent) - PhD approved
-University of Munich,Germany,0,0,0,,MSc required,,High,,,MSRT 2027 Group A (Excellent) - PhD approved
-Technical University of Munich,Germany,0,0,0,,MSc required,,High,,,MSRT 2027 Group A (Excellent) - PhD approved
+﻿University,Country,Total Supervisors,Professors,Dr,Department / Doctoral School / Route,MSc Requirement & Equivalence,Funding / Salary Available,Priority,Key Deadlines,Relevant Research Areas,Notes & Source
+Ruprecht Karls University Heidelberg,Germany,5,5,0,"ZITI (Automation Lab), IWR / IPA, IMSEAM, BioQuant (BMCV), DKFZ MIC",MSc required,TV-L E13 / Helmholtz DKFZ / RTG 3270,High,Rolling chair positions & RTG calls,"Automation & control, biorobotics, biomedical/medical image computing, CV",MSRT 2027 Group A (Excellent) - PhD approved
+University of Munich,Germany,3,3,0,"Dept. of Informatics (CompVis), Dept. of Statistics (Bioimaging, muniq.ai), MCML / relAI",MSc required,TV-L E13 / relAI (Zuse School) / MCML,High,relAI: 2027-01-19 (Refs: 2027-01-26); MCML closed 2026-12-07,"Medical/bioimaging ML, computer vision, statistical ML (no Control/Robotics engineering dept.)",MSRT 2027 Group A (Excellent) - PhD approved
+Technical University of Munich,Germany,8,8,0,"MIRMI, School of CIT (LSR, CPS, CV), School of Eng. & Design (AIS), AI-Med, relAI, TUM Jobs",MSc required,TV-L E13 (100% salaried research associate) / relAI / MIRMI,High,relAI: 2027-01-19; Rolling chair & mytum.de/jobs,"Automatic control, mechatronics, wearable/bio-robotics, Industry 4.0/digital twins, medical/robot vision",MSRT 2027 Group A (Excellent) - PhD approved
 Charite Universitatsmedizin Berlin,Germany,0,0,0,,MSc required,,High,,,MSRT 2027 Group A (Excellent) - PhD approved
 Humboldt University of Berlin,Germany,0,0,0,,MSc required,,High,,,MSRT 2027 Group A (Excellent) - PhD approved
 Free University of Berlin,Germany,0,0,0,,MSc required,,High,,,MSRT 2027 Group A (Excellent) - PhD approved

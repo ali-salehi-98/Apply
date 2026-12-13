@@ -12,4 +12,4 @@
 
 ## Upcoming Deadlines
 
-*(Add applications here or let Gemini populate them from your searches and email replies.)*
+- [ ] **#MUNICH-RELAI-1901** | **2027-01-19** *(Refs: 2027-01-26)* | **TUM & LMU Munich (Germany)** — *Konrad Zuse School of Excellence in Reliable AI (relAI) PhD* | Funded: **TV-L E13** | M.Sc. eligible | Matching PIs: Schoellig, Althoff, Wachinger, Bischl | Link: https://zuseschoolrelai.de/
