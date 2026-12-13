@@ -3,7 +3,7 @@
 Reference template: `EMAIL_TEMPLATES/template.txt`
 
 ## Mandatory Structure
-- **Subject:** `Prospective PhD Application – Mechatronics / Control (Ali Salehi)` *(or `PhD Inquiry – <Research Topic> (Ali Salehi)`)*
+- **Subject:** `Prospective PhD Application` *(use this clean default for cold outreach; only append a specific call/topic like `Prospective PhD Application: <Position Title / Topic>` when replying to a specific advertised opening)*
 - **Paragraph 1 (Hook & Fit):**
   - Introduce yourself: M.Sc. graduate in Mechatronic Engineering from Amirkabir University of Technology (with a B.Sc. in Electrical Engineering – Control Systems from Isfahan University of Technology), planning to apply for a PhD at **[University / Institute]** for **[Rolling 2027 / Autumn 2027]** entry.
   - State alignment with the professor's research and **mention at least one specific recent paper or active project** of theirs (from their university/lab page, Google Scholar, or LinkedIn) using natural phrasing: `"My research background in [X] aligns closely with your work on [Y], and I would be keen to build on this direction in your group."` (or `"I would value your advice on whether you would consider supervising a proposal from me."`). Avoid `"your work fits my background"` and stiff closers like `"I would welcome the opportunity to..."`.
