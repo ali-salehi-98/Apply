@@ -1,0 +1,268 @@
+% =====================================================================
+%  Ali Salehi - Academic PhD CV (4 EU Track Variants + Adaptation Flags)
+%  Variants: control | robotics | industrial | cv
+%  Compile example:
+%    pdflatex "\def\variant{control}\input{CV_Ali Salehi.tex}"
+%  Adaptation flags (for university/country tailoring):
+%    \showphototrue / \showphotofalse  (ON for Continental EU; OFF for UK/IE/blind calls)
+%    \includehighschoolfalse / \includehighschooltrue (ON only if portal/TUM requires gap-free HS)
+% =====================================================================
+\providecommand{\variant}{control}
+
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[left=1.55cm,right=1.55cm,top=1.25cm,bottom=1.4cm]{geometry}
+\usepackage{xcolor,titlesec,enumitem,graphicx,fancyhdr,hyperref}
+\usepackage{microtype,needspace}
+
+\definecolor{accent}{HTML}{2F6DB5}
+\definecolor{muted}{HTML}{5E5E5E}
+\hypersetup{colorlinks=false,pdfborder={0 0 0},pdftitle={Ali Salehi - Academic CV},pdfauthor={Ali Salehi}}
+
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\footnotesize\itshape\color{muted}Ali Salehi --- Academic CV $\cdot$ \thepage}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=0.5pt,topsep=2.5pt,parsep=0pt,label=\textbullet}
+
+% --- section style
+\usepackage{etoolbox}
+\preto\section{\Needspace{6\baselineskip}}
+\titleformat{\section}{\bfseries\large\color{accent}}{}{0em}{\hspace{0.35em}\MakeUppercase}[{\vspace{1pt}\color{accent}\titlerule[0.7pt]}]
+\titlespacing*{\section}{0pt}{6pt}{5pt}
+
+% --- helpers (safe against \hfill title collisions)
+% \entry{title}{date/right}{subtitle}{place}
+\newcommand{\entry}[4]{\Needspace{4\baselineskip}\vspace{3pt}\noindent%
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r@{}}
+    {\bfseries #1} & {\color{muted}#2}
+  \end{tabular*}\par%
+  \ifx\relax#3\relax\else%
+    \noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r@{}}
+      {\itshape\color{muted}#3} & {\itshape\color{muted}#4}
+    \end{tabular*}\par%
+  \fi}
+\newcommand{\plainentry}[4]{\vspace{3pt}\noindent%
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r@{}}
+    {#1} & {\color{muted}#2}
+  \end{tabular*}\par%
+  \ifx\relax#3\relax\else%
+    \noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r@{}}
+      {\itshape\color{muted}#3} & {\itshape\color{muted}#4}
+    \end{tabular*}\par%
+  \fi}
+
+% --- variant switches
+\newif\ifcv\newif\ifrob\newif\ifind\newif\ifctl
+\def\tmpa{cv}\def\tmpb{robotics}\def\tmpc{industrial}\def\tmpd{control}\edef\tmpv{\variant}
+\ifx\tmpv\tmpa\cvtrue\fi \ifx\tmpv\tmpb\robtrue\fi \ifx\tmpv\tmpc\indtrue\fi \ifx\tmpv\tmpd\ctltrue\fi
+
+% --- country/portal adaptation switches
+\newif\ifshowphoto
+\showphototrue            % Set \showphotofalse for UK, Ireland, or photo-free EU calls
+\newif\ifincludehighschool
+\includehighschoolfalse   % Set \includehighschooltrue for gap-free CVs (e.g., TUM)
+
+% =====================================================================
+%  CONTENT: Research & Academic Projects
+% =====================================================================
+\newcommand{\projTrack}{%
+\entry{Tracking Platform with Object Detection (M.Sc. Thesis)}{AUT, Tehran}{}{}
+\begin{itemize}
+ \item Designed a 2-DOF tracking platform in SolidWorks, transferred the CAD assembly to Simscape Multibody, derived its kinematic and dynamic models, and validated the physical model in MATLAB/Simulink.
+ \item Implemented and compared three controllers in Simscape Multibody simulation: PD with gravity compensation, inverse dynamics (computed-torque), and sliding mode control (SMC).
+ \item Built a vision-based target tracking pipeline in Python/OpenCV using YOLO for moving-target detection and click-based selection followed by Lucas--Kanade optical flow and Kalman filtering, feeding the tracked target center as the controller reference signal.
+\end{itemize}}
+
+\newcommand{\projOct}{%
+\entry{OCT Angiography Image Analysis for Diabetic Retinopathy (Manuscript in Prep.)}{AUT, Tehran}{}{}
+\begin{itemize}
+ \item Manuscript: \textit{Geometric Perfusion Deficit on OCT Angiography for Diabetic Retinopathy Assessment: Effects of Threshold Selection and Axial Length Correction}, in collaboration with an ophthalmologist and supervised by Dr. M. A. Khosravi.
+ \item Implemented the image-processing pipeline: OCTA image preparation, multi-threshold segmentation, and quantitative computation of the geometric perfusion deficit (GPD).
+\end{itemize}}
+
+\newcommand{\projFpga}{%
+\entry{FPGA-Based Image Processing System (Course Project)}{Digital Systems Design, IUT}{}{}
+\begin{itemize}
+ \item Implemented image resizing, denoising, Gaussian filtering, and median filtering on an FPGA in Verilog.
+ \item Developed a serial UART communication interface (TX/RX) to transfer images between a PC and the FPGA board.
+ \item Designed and simulated real-time hardware modules for image enhancement on an FPGA development board.
+\end{itemize}}
+
+\newcommand{\projAuto}{%
+\entry{Image-Based Autoleveller System (B.Sc. Thesis)}{IUT, Isfahan}{}{}
+\begin{itemize}
+ \item Developed an image-based monitoring concept for yarn thickness uniformity under the supervision of Dr. J. Ghaisari.
+\end{itemize}}
+
+\newcommand{\projFio}{%
+\entry{Industrial Process Simulation Using Factory I/O}{IUT -- AUT}{}{}
+\begin{itemize}
+ \item Simulated an automated industrial process with sensor/actuator integration and full process-flow logic.
+ \item Programmed Ladder Diagram control routines inside a connected PLC simulation environment.
+\end{itemize}}
+
+\newcommand{\projFault}{%
+\entry{Motor Fault Classification with Deep Learning (Team of 3)}{Computational Intelligence, AUT}{}{}
+\begin{itemize}
+ \item Classified rotor imbalance levels from motor vibration data (MAFAULDA) using a CNN on wavelet scalogram images (86.6\% test accuracy) and an MLP (87.6\% test accuracy) in Python (TensorFlow/Keras).
+\end{itemize}}
+
+% =====================================================================
+%  CONTENT: Work Experience (reverse chronological)
+% =====================================================================
+\newcommand{\workSection}{%
+\section{Industrial \& Lab Experience}
+\entry{PLC Automation Technician}{Fall 2025}{Private Industrial Workshop}{Isfahan, Iran}
+\begin{itemize}
+ \item Designed and implemented the electrical and control systems for a Servo Blade Pleating Machine that folds fiber sheets at programmable pleat heights for water purification filters.
+ \item Designed and built the electrical and automation systems for an Automated Water Filter End-Cap Assembly Machine, integrating rotary clamping and thermal element/lamp heating to fuse plastic cylinder ends.
+ \item Programmed PLCs, wired industrial control panels, and integrated servo drives and sensors for precision motion control.
+\end{itemize}
+\entry{Operating Room Disinfection System Project}{Fall 2024}{Interactive Robotics Lab (Supervisor: Dr. M. A. Khosravi)}{AUT, Tehran}
+\begin{itemize}
+ \item Mechanical team member developing an automated operating-room disinfection unit using an air and disinfectant pumping architecture; contributed to mechanical design, assembly, and system integration.
+\end{itemize}
+\entry{PLC-Based Maintenance Assistant}{Winter 2022}{Private Industrial Workshop}{Isfahan, Iran}
+\begin{itemize}
+ \item Participated in overhauling industrial turning machines; implemented PLC-based control upgrades and fault diagnostics.
+\end{itemize}
+\entry{PLC Automation Intern}{Summer 2021 (3 months)}{Foolad Technic}{Isfahan, Iran}
+\begin{itemize}
+ \item Contributed to PLC automation projects for steelmaking production lines, gaining hands-on experience with industrial PLCs and field devices.
+\end{itemize}
+\entry{Electrical Panel Assembler}{Summer 2020}{Private Industrial Workshop}{Isfahan, Iran}
+\begin{itemize}
+ \item Assembled industrial control cabinets from wiring schematics using contactors, relays, and circuit breakers.
+\end{itemize}}
+
+% =====================================================================
+%  ORDER of projects per variant
+% =====================================================================
+\newcommand{\projSection}{%
+\section{Research \& Academic Projects}
+\ifcv   \projTrack\projOct\projFault\projFpga\projAuto\projFio\fi
+\ifrob  \projTrack\projFault\projOct\projFio\projFpga\projAuto\fi
+\ifind  \projFio\projTrack\projFault\projOct\projAuto\projFpga\fi
+\ifctl  \projTrack\projAuto\projFault\projFio\projOct\projFpga\fi}
+
+% =====================================================================
+\begin{document}
+\thispagestyle{fancy}
+
+% ---------------- Header ----------------
+\ifshowphoto
+\noindent\begin{minipage}[t]{0.78\textwidth}\vspace{0pt}
+ {\fontsize{24}{26}\selectfont\bfseries\color{accent}Ali Salehi}\\[3pt]
+ {\color{muted}\small M.Sc. in Mechatronic Engineering $\cdot$ Amirkabir University of Technology (Tehran Polytechnic)\\
+ B.Sc. in Electrical Engineering (Control Systems) $\cdot$ Isfahan University of Technology}\\[3pt]
+ {\color{muted}\small \href{mailto:ali.salehi.eng.98@gmail.com}{ali.salehi.eng.98@gmail.com} \quad$\bullet$\quad \href{https://www.linkedin.com/in/ali-salehi07}{LinkedIn: ali-salehi07} \quad$\bullet$\quad Tehran, Iran}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.18\textwidth}\raggedleft\vspace{0pt}
+ \raisebox{-\height}{\includegraphics[width=2.7cm]{photo.png}}
+\end{minipage}
+\else
+\noindent{\fontsize{24}{26}\selectfont\bfseries\color{accent}Ali Salehi}\\[3pt]
+{\color{muted}\small M.Sc. in Mechatronic Engineering $\cdot$ Amirkabir University of Technology (Tehran Polytechnic) $\cdot$ B.Sc. in Electrical Engineering (Control Systems) $\cdot$ IUT}\\[3pt]
+{\color{muted}\small \href{mailto:ali.salehi.eng.98@gmail.com}{ali.salehi.eng.98@gmail.com} \quad$\bullet$\quad \href{https://www.linkedin.com/in/ali-salehi07}{LinkedIn: ali-salehi07} \quad$\bullet$\quad Tehran, Iran}
+\fi
+
+% ---------------- Research Interests ----------------
+\section{Research Interests}
+\begin{itemize}
+\ifcv  \item \textbf{Applied Computer Vision:} Medical Image Analysis, Visual Detection \& Tracking, Industrial Visual Inspection, Embedded/FPGA Vision\fi
+\ifrob \item \textbf{Robotics \& Mechatronics:} Visual Servoing \& Target Tracking, Robot Modeling \& Motion Control, Medical \& Assistive Robotics\fi
+\ifind \item \textbf{Industrial Automation \& Smart Manufacturing:} PLC \& Servo Motion Control, Industrial IoT, Fault Diagnosis \& Predictive Maintenance\fi
+\ifctl \item \textbf{Control \& Mechatronics:} Mechatronic Motion Control, System Identification, Visual Servoing, Intelligent \& Data-Driven Control\fi
+\end{itemize}
+
+% ---------------- Education ----------------
+\section{Education}
+\entry{Master of Science in Mechatronic Engineering}{Sep. 2022 -- Sep. 2025}{Amirkabir University of Technology (AUT), Dept. of Electrical Engineering}{Tehran, Iran}
+\begin{itemize}
+ \item \textbf{Cumulative GPA:} 15.93 / 20.00 \quad (Core Courses: 16.19 / 20.00; scale: 0--20, pass: 12.00)
+ \item \textbf{Thesis:} Modeling and Control of a Tracking Platform with Object Detection Capability \quad (\textbf{Supervisor:} Dr. Mohammad A. Khosravi)
+\end{itemize}
+\entry{Bachelor of Science in Electrical Engineering (Control Systems)}{Sep. 2017 -- Feb. 2022}{Isfahan University of Technology (IUT), Dept. of Electrical \& Computer Engineering}{Isfahan, Iran}
+\begin{itemize}
+ \item \textbf{Cumulative GPA:} 14.95 / 20.00 \quad (Specialized Courses: 16.84 / 20.00; Final Year: 17.17 \& 17.98 / 20.00; scale: 0--20, pass: 10.00)
+ \item \textbf{Thesis:} Image-Based Autoleveller System for Yarn Thickness Uniformity \quad (\textbf{Supervisor:} Dr. Jafar Ghaisari)
+\end{itemize}
+\ifincludehighschool
+\plainentry{Diploma in Mathematics and Physics}{Sep. 2013 -- Jun. 2017}{Shahid Ajei High School}{Najafabad, Iran}
+\fi
+
+% ---------------- Projects & Experience ----------------
+\projSection
+\workSection
+
+% ---------------- Teaching ----------------
+\section{Teaching Experience}
+\entry{Graduate Teaching Assistant}{Fall 2023 -- Fall 2025}{Department of Electrical Engineering, Amirkabir University of Technology (AUT)}{Tehran, Iran}
+\begin{itemize}
+ \item \textbf{Industrial Control} (Fall 2025, Fall 2024; Instructor: Dr. M. A. Khosravi): taught practical PLC programming and Factory I/O simulation; led weekly problem-solving and lab sessions; graded assignments, projects, and exams.
+ \item \textbf{Stochastic Processes} (Spring 2024): collaborated on preparing structured lecture slides, streamlined course materials, and assisted students.
+ \item \textbf{Electrical Circuits I} (Fall 2023): delivered a 5-hour seminar on electrical--mechanical analogies and domain conversion methods; led tutorials and graded assignments.
+\end{itemize}
+
+% ---------------- Service & Volunteer ----------------
+\section{Academic Service \& Volunteer Experience}
+\entry{International Conference on Robotics and Mechatronics (ICRoM)}{2023 -- 2025}{Robotics Society of Iran}{Iran}
+\begin{itemize}
+ \item \textbf{Peer Reviewer} (Dec. 2024, Dec. 2025): reviewed conference manuscripts; \textbf{Executive Committee Member} (Dec. 2023, Dec. 2024).
+\end{itemize}
+\entry{IEEE Student Branch -- Organizational Volunteer}{Sep. 2018 -- Sep. 2019}{Isfahan University of Technology (IUT)}{Isfahan, Iran}
+\begin{itemize}
+ \item Organized technical workshops and educational classes for undergraduate engineering students.
+\end{itemize}
+
+% ---------------- Skills ----------------
+\section{Technical Skills \& Coursework}
+\ifcv
+ \def\skProg{Python (OpenCV, TensorFlow/Keras, PyTorch -- intro.), MATLAB, C, Verilog}
+ \def\skTools{Simulink, Simscape Multibody, ModelSim, Proteus, ROS 2 (intro.), SolidWorks, SIMATIC (Siemens)}
+ \def\crsMain{Image Processing, Computer Vision, Computational Intelligence, Intro. to Robotics, Modern Control, Linear Control Systems, FPGA, System Identification, Linear Algebra}
+\fi
+\ifrob
+ \def\skProg{Python (OpenCV, TensorFlow/Keras, PyTorch -- intro.), MATLAB, C, Verilog}
+ \def\skTools{Simulink, Simscape Multibody, SolidWorks, ROS 2 (intro.), SIMATIC (Siemens), Proteus, ModelSim}
+ \def\crsMain{Advanced Robotics, Intro. to Robotics, Modern Control, Linear Control Systems, System Identification, Computational Intelligence, Image Processing, Instrumentation, FPGA}
+\fi
+\ifind
+ \def\skProg{C, MATLAB, Python (OpenCV, TensorFlow/Keras, PyTorch -- intro.), Verilog}
+ \def\skTools{SIMATIC (Siemens), Factory I/O, Simulink, Simscape Multibody, SolidWorks, Proteus, ModelSim, ROS 2 (intro.)}
+ \def\crsMain{PLC Programming, Industrial IoT, Instrumentation, Linear Control Systems, Modern Control, System Identification, Intro. to Robotics, Computational Intelligence, FPGA}
+\fi
+\ifctl
+ \def\skProg{MATLAB, Python (OpenCV, TensorFlow/Keras, PyTorch -- intro.), C, Verilog}
+ \def\skTools{Simulink, Simscape Multibody, SolidWorks, ROS 2 (intro.), SIMATIC (Siemens), Factory I/O, Proteus, ModelSim}
+ \def\crsMain{Modern Control, Linear Control Systems, System Identification, Computational Intelligence, Advanced Robotics, Intro. to Robotics, Instrumentation, PLC Programming, Linear Algebra}
+\fi
+\begingroup\setlength{\tabcolsep}{0pt}\small
+\begin{tabular}{@{\hspace{0.2em}}p{0.47\textwidth}@{\hspace{0.03\textwidth}}p{0.49\textwidth}}
+ \textbf{Programming:} \skProg & \textbf{Tools:} \skTools \\[2pt]
+ \textbf{Environment:} Linux, Git, \LaTeX & \textbf{Languages:} Persian (Native), English (Working Proficiency)
+\end{tabular}\endgroup
+\begin{itemize}
+ \item \textbf{Selected Coursework:} \crsMain
+\end{itemize}
+
+% ---------------- References ----------------
+\section{References}
+\noindent\hspace{0.2em}\begin{minipage}[t]{0.47\textwidth}
+\textbf{Dr. Mohammad A. Khosravi}\\
+Associate Professor, Faculty of Electrical Engineering,\\
+Amirkabir University of Technology, Tehran, Iran\\
+\href{mailto:m.a.khosravi@aut.ac.ir}{m.a.khosravi@aut.ac.ir}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\textwidth}
+\textbf{Dr. Abdolreza Ohadi}\\
+Professor, Faculty of Electrical Engineering,\\
+Amirkabir University of Technology, Tehran, Iran\\
+\href{mailto:a_r_ohadi@aut.ac.ir}{a\_r\_ohadi@aut.ac.ir}
+\end{minipage}
+
+\end{document}
