@@ -13,7 +13,9 @@ Tracks whether each PhD program / position allows **applicant self-upload (PDF)*
 
 | #TAG | University & Program | Country | Deadline | RL Submission Mode | Referees Required | Notes & Link |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `#BERLIN-BIH-0127` | **Charité & BIH Berlin** — *BIH PhD Program* | Germany | `Mid-Jan 2027` *(opens)* | **Self-Upload PDF / Portal** *(check Jan call)* | 2 | Annual call for vetted BIH/Charité projects ([bihealth.org](https://www.bihealth.org/en/career/open-calls)). |
 | `#MUNICH-RELAI-1901` | **TUM & LMU Munich** — *Konrad Zuse School of Excellence in Reliable AI (relAI)* | Germany | `2027-01-19` *(Refs: `2027-01-26`)* | **Direct Referee Email/Link** | 2 | Portal sends automated upload instructions directly to the 2 nominated referees after you submit ([zuseschoolrelai.de](https://zuseschoolrelai.de/)). |
+| `#BERLIN-BCCN-1503` | **HU / TU / FU / Charité Berlin** — *BCCN Berlin PhD Program* | Germany | `2027-03-15` | **Direct Referee Email/Link** | 2 | Referees must email signed PDFs directly to `graduateprograms@bccn-berlin.de` with subject `"Reference letter for PhD applicant [Name]"` ([bccn-berlin.de](https://www.bccn-berlin.de/)). |
 
 ---
 

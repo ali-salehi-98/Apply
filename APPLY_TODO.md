@@ -12,4 +12,6 @@
 
 ## Upcoming Deadlines
 
+- [ ] **#BERLIN-BIH-0127** | **Mid-Jan 2027** *(opens Jan 2027)* | **Charité & BIH Berlin (Germany)** — *BIH PhD Program (Medical Imaging & Digital Health)* | Funded: **TV-L E13 (65%)** | M.Sc. eligible | Matching PIs: Keeve, Penzkofer | Link: https://www.bihealth.org/en/career/open-calls
 - [ ] **#MUNICH-RELAI-1901** | **2027-01-19** *(Refs: 2027-01-26)* | **TUM & LMU Munich (Germany)** — *Konrad Zuse School of Excellence in Reliable AI (relAI) PhD* | Funded: **TV-L E13** | M.Sc. eligible | Matching PIs: Schoellig, Althoff, Wachinger, Bischl | Link: https://zuseschoolrelai.de/
+- [ ] **#BERLIN-BCCN-1503** | **2027-03-15** | **HU / TU / FU / Charité Berlin (Germany)** — *BCCN Berlin International Doctoral Program in Computational Neuroscience* | Funded: **TV-L E13 / Stipend** | M.Sc. eligible | Joint Berlin neuroscience/AI/robotics | Link: https://www.bccn-berlin.de/
