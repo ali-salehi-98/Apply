@@ -59,3 +59,12 @@ description: Always-on workspace rules for an EU MSc-to-PhD application project.
 
 ## 9. Response Language Rule
 - **Always reply in English:** Regardless of the language the user writes in, always respond in clear, concise **English** to minimize token consumption.
+
+## 10. Per-University Discovery Protocol (3-University Batches)
+- Process target universities from `UNIVERSITIES/EU_Uni.csv` in **batches of 3**.
+- Never skip a university just because prior casual leads exist from `Professor_Tracker.xlsx`; use `PROFESSORS/PhD_supervisors_cleaned.csv` and Gmail history strictly to **avoid duplicate outreach** or re-emailing closed/applied leads.
+- For **each** university in a batch, systematically execute all 4 steps:
+  1. **Faculties & Doctoral Schools:** Identify all relevant faculties/departments (Control/EE, Mechatronics/Mechanical, Robotics/Automation, Computer Vision/CS, Medical Imaging) and doctoral schools/RTGs.
+  2. **Labs & PIs:** Find all matching research groups and PIs, verify official institutional emails, active supervision/hiring status, and 2024–2026 papers/projects, and assign the matching CV track (`CV_Control`, `CV_Robotics`, `CV_Automation`, `CV_Computer_Vision`).
+  3. **Open Calls & Portals:** Check university job boards, lab "Open Positions" pages, **FindAPhD**, **EURAXESS**, and country portals (e.g., AcademicTransfer) for funded M.Sc. → PhD positions and MSCA Doctoral Networks.
+  4. **Sync & Commit:** Add non-duplicate PIs to `PROFESSORS/PhD_supervisors_cleaned.csv` (with `last_email_date` tracked once emailed), update `UNIVERSITIES/EU_Uni.csv`, log active open calls with `#TAG` in `APPLY_TODO.md` and `apply_links_by_deadline.csv`, and commit to Git.
