@@ -5,9 +5,9 @@
 
 ---
 
-## Try 2 Follow-Up Drafts (27 Leads Sent 11–18 Days Ago: `2026-11-26` to `2026-12-03`)
+## Personalized Try 2 Follow-Up Drafts (27 Remaining Leads)
 
-### 1. Nadieh Khalili (`PRIOR-007`) — Radboud University Nijmegen
+### 1. Nadieh Khalili (`PRIOR-007`) — Radboud University Medical Center
 - **To:** `nadieh.khalili@radboudumc.nl`
 - **Subject:** `Re: PhD inquiry: computer vision and deep learning (M.Sc. Mechatronics, Amirkabir University)`
 - **Thread ID:** `1a21e864f99b8593` | **Last Email:** `2026-11-27`
@@ -15,11 +15,11 @@
 ```text
 Dear Dr. Khalili,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Radboud University Nijmegen for 2027 entry.
+I hope your week is going well. I wanted to briefly follow up on my earlier note about a 2027 PhD position in your group at Radboud University Medical Center working on computer vision and deep learning, which connects closely to my background in medical image analysis (OCT angiography) and visual tracking.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+If you have a moment, could you let me know whether you expect funded openings for international M.Sc. applicants, or which doctoral school or application route you would suggest?
 
-Thank you very much for your time and consideration.
+Thank you very much for your time.
 
 Kind regards,
 Ali Salehi
@@ -34,11 +34,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Wrede,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Bielefeld University for 2027 entry.
+I am writing to gently follow up on my previous email regarding a prospective PhD in medical assistance systems and interactive AI at Bielefeld University. My experience in our automated operating-room disinfection prototype and visual tracking work remains a strong match for this direction.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+I understand December is busy, so I would greatly appreciate a short reply on whether funded positions or doctoral school seats may be available for 2027 entry.
 
-Thank you very much for your time and consideration.
+Thank you for considering my inquiry.
 
 Kind regards,
 Ali Salehi
@@ -53,11 +53,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Maag,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Heinrich Heine University Düsseldorf for 2027 entry.
+I hope this message finds you well. Following up briefly on my earlier PhD inquiry at Heinrich Heine University Düsseldorf, I remain very interested in your group's work on reliable perception and uncertainty in computer vision and in building on my experience with Kalman-filtered optical flow tracking and vision-based control.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Would you be able to share whether you anticipate funded PhD openings for 2027, or recommend a specific fellowship or formal call I should apply through?
 
-Thank you very much for your time and consideration.
+Many thanks for your time.
 
 Kind regards,
 Ali Salehi
@@ -72,18 +72,18 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Pirk,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Kiel University for 2027 entry.
+I wanted to send a short reminder regarding my earlier email about joining your group at Kiel University as a PhD student in embodied AI and robotics. Given my background in 2-DOF multibody modeling in Simscape and YOLO-based visual tracking, I would be glad to contribute to your ongoing projects.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Could you let me know if any funded PhD positions are expected for 2027 entry, or if applications go through a central doctoral program?
 
-Thank you very much for your time and consideration.
+Thank you very much for your help.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 5. Prof. Dr.-Ing. Daniel Sonntag (`PRIOR-029`) — Universität Oldenburg
+### 5. Prof. Dr.-Ing. Daniel Sonntag (`PRIOR-029`) — University of Oldenburg
 - **To:** `daniel.sonntag@uol.de`
 - **Subject:** `Re: PhD inquiry: applied AI for industrial and medical systems (M.Sc. Mechatronics, Amirkabir University)`
 - **Thread ID:** `1a2223de232adc97` | **Last Email:** `2026-12-01`
@@ -91,11 +91,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Sonntag,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Oldenburg for 2027 entry.
+I hope your week is going well. I wanted to briefly follow up on my earlier note about a 2027 PhD position in your group at University of Oldenburg working on applied AI for industrial and medical systems, which connects closely to my background in industrial PLC/automation systems and OCT angiography image analysis.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+If you have a moment, could you let me know whether you expect funded openings for international M.Sc. applicants, or which doctoral school or application route you would suggest?
 
-Thank you very much for your time and consideration.
+Thank you very much for your time.
 
 Kind regards,
 Ali Salehi
@@ -110,18 +110,18 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Ropinski,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Ulm University for 2027 entry.
+I am writing to gently follow up on my previous email regarding a prospective PhD in computer vision and medical imaging at Ulm University. My experience in OCT angiography segmentation and GPD analysis remains a strong match for this direction.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+I understand December is busy, so I would greatly appreciate a short reply on whether funded positions or doctoral school seats may be available for 2027 entry.
 
-Thank you very much for your time and consideration.
+Thank you for considering my inquiry.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 7. Prof. Dr.-Ing. Margret Keuper (`PRIOR-040`) — Universität Mannheim
+### 7. Prof. Dr.-Ing. Margret Keuper (`PRIOR-040`) — University of Mannheim
 - **To:** `keuper@uni-mannheim.de`
 - **Subject:** `Re: PhD inquiry: motion estimation, tracking and reliable deep learning – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a22c12fabccb7f5` | **Last Email:** `2026-12-01`
@@ -129,11 +129,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Keuper,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Mannheim for 2027 entry.
+I hope this message finds you well. Following up briefly on my earlier PhD inquiry at University of Mannheim, I remain very interested in your group's work on motion estimation and object tracking and in building on my experience with Lucas-Kanade optical flow, Kalman filtering, and YOLO target tracking.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Would you be able to share whether you anticipate funded PhD openings for 2027, or recommend a specific fellowship or formal call I should apply through?
 
-Thank you very much for your time and consideration.
+Many thanks for your time.
 
 Kind regards,
 Ali Salehi
@@ -148,11 +148,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Wand,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Johannes Gutenberg University Mainz for 2027 entry.
+I wanted to send a short reminder regarding my earlier email about joining your group at Johannes Gutenberg University Mainz as a PhD student in machine learning and dynamical systems. Given my background in multibody dynamic modeling and data-driven fault classification, I would be glad to contribute to your ongoing projects.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Could you let me know if any funded PhD positions are expected for 2027 entry, or if applications go through a central doctoral program?
 
-Thank you very much for your time and consideration.
+Thank you very much for your help.
 
 Kind regards,
 Ali Salehi
@@ -167,18 +167,18 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Dr. Weber,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Leibniz University Hannover for 2027 entry.
+I hope your week is going well. I wanted to briefly follow up on my earlier note about a 2027 PhD position in your group at Leibniz University Hannover working on medical imaging and surgical assistance, which connects closely to my background in OCT angiography image analysis and our operating-room disinfection system.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+If you have a moment, could you let me know whether you expect funded openings for international M.Sc. applicants, or which doctoral school or application route you would suggest?
 
-Thank you very much for your time and consideration.
+Thank you very much for your time.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 10. Prof. Jesus Tordesillas (`PRIOR-045`) — Comillas Pontifical University
+### 10. Prof. Jesus Tordesillas (`PRIOR-045`) — Comillas Pontifical University (TRAIL)
 - **To:** `jtordesillas@comillas.edu`
 - **Subject:** `Re: PhD application: learning-based navigation (TRAIL, Comillas-ICAI)`
 - **Thread ID:** `1a214afd7976adfa` | **Last Email:** `2026-11-26`
@@ -186,18 +186,18 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Tordesillas,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Comillas Pontifical University for 2027 entry.
+I am writing to gently follow up on my previous email regarding a prospective PhD in learning-based navigation and robotics at Comillas Pontifical University (TRAIL). My experience in vision-guided 2-DOF tracking control and dynamic modeling remains a strong match for this direction.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+I understand December is busy, so I would greatly appreciate a short reply on whether funded positions or doctoral school seats may be available for 2027 entry.
 
-Thank you very much for your time and consideration.
+Thank you for considering my inquiry.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 11. Dr.-Ing. Heiko Hamann (`PRIOR-047`) — Universität Konstanz
+### 11. Dr.-Ing. Heiko Hamann (`PRIOR-047`) — University of Konstanz
 - **To:** `heiko.hamann@uni-konstanz.de`
 - **Subject:** `Re: PhD inquiry: vision-based robotics and learning for robot systems – M.Sc. Mechatronics, Amirkabir University, Tehran Polytechnic`
 - **Thread ID:** `1a22c8c66dcea0de` | **Last Email:** `2026-12-02`
@@ -205,11 +205,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Hamann,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Konstanz for 2027 entry.
+I hope this message finds you well. Following up briefly on my earlier PhD inquiry at University of Konstanz, I remain very interested in your group's work on vision-based robotics and robot learning and in building on my experience with coupling OpenCV target tracking with 2-DOF robot control.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Would you be able to share whether you anticipate funded PhD openings for 2027, or recommend a specific fellowship or formal call I should apply through?
 
-Thank you very much for your time and consideration.
+Many thanks for your time.
 
 Kind regards,
 Ali Salehi
@@ -224,11 +224,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Houben,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Ruhr-Universität Bochum / H-BRS for 2027 entry.
+I wanted to send a short reminder regarding my earlier email about joining your group at Ruhr-Universität Bochum / H-BRS as a PhD student in robot vision and learning-based control. Given my background in YOLO + optical flow tracking integrated with computed-torque and SMC control, I would be glad to contribute to your ongoing projects.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Could you let me know if any funded PhD positions are expected for 2027 entry, or if applications go through a central doctoral program?
 
-Thank you very much for your time and consideration.
+Thank you very much for your help.
 
 Kind regards,
 Ali Salehi
@@ -243,11 +243,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Roig,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Goethe University Frankfurt for 2027 entry.
+I hope your week is going well. I wanted to briefly follow up on my earlier note about a 2027 PhD position in your group at Goethe University Frankfurt working on computer vision and biomedical applications, which connects closely to my background in retinal OCT angiography image segmentation and visual tracking.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+If you have a moment, could you let me know whether you expect funded openings for international M.Sc. applicants, or which doctoral school or application route you would suggest?
 
-Thank you very much for your time and consideration.
+Thank you very much for your time.
 
 Kind regards,
 Ali Salehi
@@ -262,18 +262,18 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Risse,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Münster for 2027 entry.
+I am writing to gently follow up on my previous email regarding a prospective PhD in object tracking and biomedical image analysis at University of Münster. My experience in optical flow target tracking and OCT angiography analysis remains a strong match for this direction.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+I understand December is busy, so I would greatly appreciate a short reply on whether funded positions or doctoral school seats may be available for 2027 entry.
 
-Thank you very much for your time and consideration.
+Thank you for considering my inquiry.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 15. Andrés Bruhn (`PRIOR-052`) — Universität Stuttgart
+### 15. Andrés Bruhn (`PRIOR-052`) — University of Stuttgart
 - **To:** `andres.bruhn@vis.uni-stuttgart.de`
 - **Subject:** `Re: PhD inquiry: optical flow, motion estimation and computer vision – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a22ea133f9e6c36` | **Last Email:** `2026-12-02`
@@ -281,11 +281,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Bruhn,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Stuttgart for 2027 entry.
+I hope this message finds you well. Following up briefly on my earlier PhD inquiry at University of Stuttgart, I remain very interested in your group's work on optical flow and motion estimation and in building on my experience with Lucas-Kanade optical flow tracking for real-time controller reference generation.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Would you be able to share whether you anticipate funded PhD openings for 2027, or recommend a specific fellowship or formal call I should apply through?
 
-Thank you very much for your time and consideration.
+Many thanks for your time.
 
 Kind regards,
 Ali Salehi
@@ -300,11 +300,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Schaub-Meyer,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at TU Darmstadt for 2027 entry.
+I wanted to send a short reminder regarding my earlier email about joining your group at TU Darmstadt as a PhD student in image and video motion analysis. Given my background in optical flow tracking and Kalman-filtered target trajectory estimation, I would be glad to contribute to your ongoing projects.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Could you let me know if any funded PhD positions are expected for 2027 entry, or if applications go through a central doctoral program?
 
-Thank you very much for your time and consideration.
+Thank you very much for your help.
 
 Kind regards,
 Ali Salehi
@@ -319,18 +319,18 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Dr. Polikovsky,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Max Planck Institute / University of Tübingen for 2027 entry.
+I hope your week is going well. I wanted to briefly follow up on my earlier note about a 2027 PhD position in your group at Max Planck Institute / University of Tübingen working on multi-camera systems and gaze estimation (WeGaze), which connects closely to my background in real-time Python/OpenCV visual tracking and dynamic control.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+If you have a moment, could you let me know whether you expect funded openings for international M.Sc. applicants, or which doctoral school or application route you would suggest?
 
-Thank you very much for your time and consideration.
+Thank you very much for your time.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 18. Prof. Dr. Vahid Babaei (`PRIOR-062`) — Universität Bonn
+### 18. Prof. Dr. Vahid Babaei (`PRIOR-062`) — University of Bonn
 - **To:** `vbabaei@uni-bonn.de`
 - **Subject:** `Re: PhD inquiry: machine learning and physics-based simulation for engineering design – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a236bb99b240a66` | **Last Email:** `2026-12-03`
@@ -338,11 +338,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Babaei,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Bonn for 2027 entry.
+I am writing to gently follow up on my previous email regarding a prospective PhD in machine learning and physics-based simulation at University of Bonn. My experience in SolidWorks-to-Simscape Multibody modeling paired with visual tracking remains a strong match for this direction.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+I understand December is busy, so I would greatly appreciate a short reply on whether funded positions or doctoral school seats may be available for 2027 entry.
 
-Thank you very much for your time and consideration.
+Thank you for considering my inquiry.
 
 Kind regards,
 Ali Salehi
@@ -357,11 +357,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Andres,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at TU Dresden for 2027 entry.
+I hope this message finds you well. Following up briefly on my earlier PhD inquiry at TU Dresden, I remain very interested in your group's work on computer vision, tracking, and biomedical imaging and in building on my experience with retinal OCT angiography segmentation and multi-target tracking.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Would you be able to share whether you anticipate funded PhD openings for 2027, or recommend a specific fellowship or formal call I should apply through?
 
-Thank you very much for your time and consideration.
+Many thanks for your time.
 
 Kind regards,
 Ali Salehi
@@ -376,11 +376,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Hellwich,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at TU Berlin for 2027 entry.
+I wanted to send a short reminder regarding my earlier email about joining your group at TU Berlin as a PhD student in computer vision for perception-action systems. Given my background in connecting YOLO + optical flow perception directly to 2-DOF control, I would be glad to contribute to your ongoing projects.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Could you let me know if any funded PhD positions are expected for 2027 entry, or if applications go through a central doctoral program?
 
-Thank you very much for your time and consideration.
+Thank you very much for your help.
 
 Kind regards,
 Ali Salehi
@@ -395,11 +395,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Eisert,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Humboldt-Universität zu Berlin for 2027 entry.
+I hope your week is going well. I wanted to briefly follow up on my earlier note about a 2027 PhD position in your group at Humboldt-Universität zu Berlin working on real-time image processing and medical imaging, which connects closely to my background in Verilog FPGA image filtering and OCT angiography analysis.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+If you have a moment, could you let me know whether you expect funded openings for international M.Sc. applicants, or which doctoral school or application route you would suggest?
 
-Thank you very much for your time and consideration.
+Thank you very much for your time.
 
 Kind regards,
 Ali Salehi
@@ -414,11 +414,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Stiefelhagen,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Karlsruhe Institute of Technology (KIT) for 2027 entry.
+I am writing to gently follow up on my previous email regarding a prospective PhD in computer vision for human-friendly robots at Karlsruhe Institute of Technology (KIT). My experience in interactive click-based target tracking and robotic control remains a strong match for this direction.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+I understand December is busy, so I would greatly appreciate a short reply on whether funded positions or doctoral school seats may be available for 2027 entry.
 
-Thank you very much for your time and consideration.
+Thank you for considering my inquiry.
 
 Kind regards,
 Ali Salehi
@@ -433,11 +433,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Mikut,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Karlsruhe Institute of Technology (KIT) for 2027 entry.
+I hope this message finds you well. Following up briefly on my earlier PhD inquiry at Karlsruhe Institute of Technology (KIT), I remain very interested in your group's work on automated biomedical image analysis and in building on my experience with OCT angiography thresholding and GPD quantification.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Would you be able to share whether you anticipate funded PhD openings for 2027, or recommend a specific fellowship or formal call I should apply through?
 
-Thank you very much for your time and consideration.
+Many thanks for your time.
 
 Kind regards,
 Ali Salehi
@@ -452,11 +452,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Leibe,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at RWTH Aachen University for 2027 entry.
+I wanted to send a short reminder regarding my earlier email about joining your group at RWTH Aachen University as a PhD student in tracking and perception for robots. Given my background in YOLO + Lucas-Kanade + Kalman target tracking in my M.Sc. thesis, I would be glad to contribute to your ongoing projects.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Could you let me know if any funded PhD positions are expected for 2027 entry, or if applications go through a central doctoral program?
 
-Thank you very much for your time and consideration.
+Thank you very much for your help.
 
 Kind regards,
 Ali Salehi
@@ -471,11 +471,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Rohr,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Heidelberg University for 2027 entry.
+I hope your week is going well. I wanted to briefly follow up on my earlier note about a 2027 PhD position in your group at Heidelberg University working on biomedical image analysis and cell/object tracking, which connects closely to my background in OCT angiography analysis and optical flow target tracking.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+If you have a moment, could you let me know whether you expect funded openings for international M.Sc. applicants, or which doctoral school or application route you would suggest?
 
-Thank you very much for your time and consideration.
+Thank you very much for your time.
 
 Kind regards,
 Ali Salehi
@@ -490,11 +490,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Fingscheidt,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at TU Braunschweig for 2027 entry.
+I am writing to gently follow up on my previous email regarding a prospective PhD in machine learning for perception and signal processing at TU Braunschweig. My experience in vibration-based fault classification (CNN/MLP) and visual tracking remains a strong match for this direction.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+I understand December is busy, so I would greatly appreciate a short reply on whether funded positions or doctoral school seats may be available for 2027 entry.
 
-Thank you very much for your time and consideration.
+Thank you for considering my inquiry.
 
 Kind regards,
 Ali Salehi
@@ -509,11 +509,11 @@ ali.salehi.eng.98@gmail.com
 ```text
 Dear Professor Merhof,
 
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Regensburg for 2027 entry.
+I hope this message finds you well. Following up briefly on my earlier PhD inquiry at University of Regensburg, I remain very interested in your group's work on biomedical image analysis and deep learning and in building on my experience with OCT angiography segmentation and GPD computation.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+Would you be able to share whether you anticipate funded PhD openings for 2027, or recommend a specific fellowship or formal call I should apply through?
 
-Thank you very much for your time and consideration.
+Many thanks for your time.
 
 Kind regards,
 Ali Salehi
