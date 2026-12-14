@@ -147,14 +147,15 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
+
 ---
 
 ## Try 2 Follow-Up Drafts (Batch 1 — 18 Control / Robotics / Automation Leads)
 
-### T2-1. dr. Giulio Dagnino () — University of Twente
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-1. dr. Giulio Dagnino (`PRIOR-003`) — University of Twente
+- **To:** `g.dagnino@utwente.nl`
+- **Subject:** `Re: PhD inquiry: image-guided medical robotics (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21d2b46ecceec8` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Dr. Dagnino,
@@ -170,10 +171,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-2. dr. ir. Wesley Roozing () — University of Twente
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-2. dr. ir. Wesley Roozing (`PRIOR-004`) — University of Twente
+- **To:** `w.roozing@utwente.nl`
+- **Subject:** `Re: PhD inquiry: robot actuation, modelling and control (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21d9112fb8f6c3` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Dr. Roozing,
@@ -189,10 +190,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-3. S.H. (Hamidreza) Mohades Kasaei, PhD () — University of Groningen
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-3. S.H. (Hamidreza) Mohades Kasaei, PhD (`PRIOR-011`) — University of Groningen
+- **To:** `hamidreza.kasaei@rug.nl`
+- **Subject:** `Re: PhD inquiry: robot perception and learning (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21d2c82a389881` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Dr. Kasaei,
@@ -208,10 +209,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-4. Dr.-Ing. Julia Timmermann () — Universität Paderborn
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-4. Dr.-Ing. Julia Timmermann (`PRIOR-014`) — Universität Paderborn
+- **To:** `julia.timmermann@hni.uni-paderborn.de`
+- **Subject:** `Re: PhD inquiry: data-driven control (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a214a15fdb788ac` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Dr. Timmermann,
@@ -227,10 +228,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-5. Prof. Dr. rer. nat. Bernhard Sick () — Universität Kassel
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-5. Prof. Dr. rer. nat. Bernhard Sick (`PRIOR-015`) — Universität Kassel
+- **To:** `bsick@uni-kassel.de`
+- **Subject:** `Re: PhD inquiry: machine learning for industrial and embedded systems (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21eb1c37bf3fb7` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Sick,
@@ -246,10 +247,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-6. Prof. Dr. rer. nat. Klaus Neumann () — Bielefeld University
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-6. Prof. Dr. rer. nat. Klaus Neumann (`PRIOR-019`) — Bielefeld University
+- **To:** `klaus.neumann@uni-bielefeld.de`
+- **Subject:** `Re: PhD inquiry: learning-based robotics for industrial manipulation (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a22435a88cd166c` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Neumann,
@@ -265,10 +266,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-7. Prof. Dr. Torsten Bertram () — TU Dortmund University
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-7. Prof. Dr. Torsten Bertram (`PRIOR-027`) — TU Dortmund University
+- **To:** `torsten.bertram@tu-dortmund.de`
+- **Subject:** `Re: PhD inquiry: control systems and robotics – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a2245d005c311c6` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Bertram,
@@ -284,10 +285,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-8. Prof. Dr.-Ing. Sebastian Zug () — Technische Universität Bergakademie Freiberg
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-8. Prof. Dr.-Ing. Sebastian Zug (`PRIOR-031`) — Technische Universität Bergakademie Freiberg
+- **To:** `sebastian.zug@informatik.tu-freiberg.de`
+- **Subject:** `Re: PhD inquiry: autonomous robots and embedded systems – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22462953e9cdeb` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Zug,
@@ -303,10 +304,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-9. Univ.Prof. Dr.-Ing. Robert Weidner () — Technische Universität Bergakademie Freiberg
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-9. Univ.Prof. Dr.-Ing. Robert Weidner (`PRIOR-032`) — Technische Universität Bergakademie Freiberg
+- **To:** `robert.weidner@aas.tu-freiberg.de`
+- **Subject:** `Re: PhD inquiry: industrial automation and robotics – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a224764f12a31e4` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Weidner,
@@ -322,10 +323,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-10. Prof. Dr. Dr. h.c. Frank Kirchner () — Universität Bremen
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-10. Prof. Dr. Dr. h.c. Frank Kirchner (`PRIOR-037`) — Universität Bremen
+- **To:** `kirchner@informatik.uni-bremen.de`
+- **Subject:** `Re: PhD inquiry: robot control and learning – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22c0fb0b32b0a6` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Kirchner,
@@ -341,10 +342,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-11. Prof. Dr. Dominik Henrich () — University of Bayreuth
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-11. Prof. Dr. Dominik Henrich (`PRIOR-042`) — University of Bayreuth
+- **To:** `dominik.henrich@uni-bayreuth.de`
+- **Subject:** `Re: PhD inquiry: sensor-based robotics and human-robot cooperation – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22c718394f3ef0` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Henrich,
@@ -360,10 +361,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-12. Prof. Dr. Andreas Nüchter () — Julius-Maximilians-Universität Würzburg
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-12. Prof. Dr. Andreas Nüchter (`PRIOR-044`) — Julius-Maximilians-Universität Würzburg
+- **To:** `andreas.nuechter@uni-wuerzburg.de`
+- **Subject:** `Re: PhD inquiry: robotics and vision-based perception – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22c7475ccb82ca` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Nüchter,
@@ -379,10 +380,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-13. Alexander Verl () — Universität Stuttgart
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-13. Alexander Verl (`PRIOR-051`) — Universität Stuttgart
+- **To:** `alexander.verl@isw.uni-stuttgart.de`
+- **Subject:** `Re: PhD inquiry: control and automation of machine tools and industrial robots – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22e9ee35233ffa` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Verl,
@@ -398,10 +399,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-14. Florentin Wörgötte () — University of Göttingen
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-14. Florentin Wörgötte (`PRIOR-053`) — University of Göttingen
+- **To:** `worgott@gwdg.de`
+- **Subject:** `Re: PhD inquiry: perception-action systems and robot vision – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22ea2a90c7568c` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Wörgötter,
@@ -417,10 +418,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-15. Prof. Dr.-Ing. Philipp Beckerle () — Friedrich-Alexander-Universität Erlangen-Nürnberg
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-15. Prof. Dr.-Ing. Philipp Beckerle (`PRIOR-060`) — Friedrich-Alexander-Universität Erlangen-Nürnberg
+- **To:** `asm-applications@fau.de`
+- **Subject:** `Re: PhD inquiry: mechatronics, human-centered robotics and control – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a236b179860e27d` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Beckerle,
@@ -436,10 +437,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-16. Erik Kyrkjebø () — Western Norway University of Applied Sciences
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-16. Erik Kyrkjebø (`PRIOR-083`) — Western Norway University of Applied Sciences
+- **To:** `erik.kyrkjebo@hvl.no`
+- **Subject:** `Re: PhD inquiry: robot modelling, motion control and human-robot interaction – M.Sc. Mechatronics, Amirkabir University`
+- **Thread ID:** `1a2466a32d0d0ca3` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Kyrkjebø,
@@ -455,10 +456,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-17. Ali Poursina () — University of Agder
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-17. Ali Poursina (`PRIOR-084`) — University of Agder
+- **To:** `poursina@uia.no`
+- **Subject:** `Re: PhD inquiry: robot dynamics, control and learning-based control – M.Sc. Mechatronics, Amirkabir University`
+- **Thread ID:** `1a246734ea12fb81` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Poursina,
@@ -474,10 +475,10 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### T2-18. Annette Stahl () — Norwegian University of Science & Technology
-- **To:** 
-- **Subject:** 
-- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+### T2-18. Annette Stahl (`PRIOR-092`) — Norwegian University of Science & Technology
+- **To:** `annette.stahl@ntnu.no`
+- **Subject:** `Re: PhD inquiry: robotic vision, object tracking and control – M.Sc. Mechatronics, Amirkabir University`
+- **Thread ID:** `1a252b1d40ae3f97` *(reply in original thread; no extra attachment needed)*
 
 ```text
 Dear Professor Stahl,
