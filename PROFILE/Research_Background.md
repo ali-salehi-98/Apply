@@ -22,7 +22,7 @@
   - **Thesis:** *Image-Based Autoleveller System for Yarn Thickness Uniformity* (Supervisor: Dr. Jafar Ghaisari)
 
 ## 3. Publications & Manuscripts
-1. *Geometric Perfusion Deficit on OCT Angiography for Diabetic Retinopathy Assessment: Effects of Threshold Selection and Axial Length Correction* — Manuscript in preparation (in collaboration with an ophthalmologist, supervised by Dr. M. A. Khosravi; developed image preparation, multi-threshold segmentation, and GPD computation).
+1. *Geometric Perfusion Deficit on OCT Angiography for Diabetic Retinopathy Assessment: Effects of Threshold Selection and Axial Length Correction* — **Research and manuscript drafting completed; currently under final supervisor/co-author writing review prior to submission** (in collaboration with an ophthalmologist, supervised by Dr. M. A. Khosravi; developed image preparation, multi-threshold segmentation, and GPD computation).
 
 ## 4. Key Research, Academic & Industrial Projects
 1. **Tracking Platform with Object Detection (M.Sc. Thesis, AUT):** SolidWorks → Simscape Multibody 2-DOF platform; PD+gravity, inverse dynamics, SMC; YOLO + optical flow + Kalman tracking in Python/OpenCV (simulation).
