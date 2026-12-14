@@ -44,7 +44,7 @@ EU_PhD_Template/
 - **Applicant:** **Ali Salehi** (`ali.salehi.eng.98@gmail.com`)
 - **MSc Degree:** M.Sc. in Mechatronic Engineering, Amirkabir University of Technology (AUT), Sep. 2022 – Sep. 2025, **GPA:** `15.93 / 20.00` (Core: `16.19 / 20.00`) | **Thesis:** *Modeling and Control of a Tracking Platform with Object Detection Capability*
 - **BSc Degree:** B.Sc. in Electrical Engineering (Control Systems), Isfahan University of Technology (IUT), Sep. 2017 – Feb. 2022, **GPA:** `14.95 / 20.00` (Specialized: `16.84 / 20.00`)
-- **Target:** **MSc → PhD** (salaried PhD positions, doctoral schools, MSCA Doctoral Networks, or funded fellowships) across Europe (`UNIVERSITIES/EU_Uni.csv` — 15 countries + top EU research institutes) for **Rolling 2027 & Autumn/Winter 2027**, **fully funded** (salary/stipend + tuition covered/waived).
+- **Target:** **MSc → PhD** (salaried PhD positions, doctoral schools, MSCA Doctoral Networks, or funded fellowships) across Europe (`UNIVERSITIES/EU_Uni.csv` — 15 countries + top EU research institutes) for **Winter 2027/28** (European Winter Semester, Oct. 2027), **fully funded** (salary/stipend + tuition covered/waived).
 - **EU Grade / Recognition Notes:** Prefer MSRT 2027 Group A/B universities in `UNIVERSITIES/EU_Uni.csv` plus top EU institutes (Max Planck, Fraunhofer, Helmholtz, Inria, CNRS, imec); IELTS planned in ~2–3 months.
 
 ---

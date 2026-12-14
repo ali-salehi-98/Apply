@@ -1,7 +1,7 @@
 # Application Preferences
 
 - **Target Degree:** PhD (M.Sc. → PhD — salaried PhD positions, doctoral schools, MSCA Doctoral Networks, or funded fellowships)
-- **Target Intake:** Rolling 2027 & Autumn/Winter 2027 (open to immediate/rolling salaried openings as well as Autumn 2027 calls)
+- **Target Intake:** Winter 2027/28 (European Winter Semester starting Oct. 2027; also open to earlier salaried PhD openings)
 - **Target European Countries:** All **Schengen** countries (working country-by-country — Netherlands, Germany, Switzerland, Nordics [Sweden, Denmark, Finland, Norway], Belgium, Austria, France, Italy, Spain, Poland, Czechia, Portugal, etc.)
 - **Funding Requirement:** **Fully funded required** (salaried PhD employment contract / stipend + tuition waived). **University rank does not matter** — include all relevant Schengen universities and research institutes regardless of ranking or MSRT tier.
 - **Target Research Areas (Tracks):**
