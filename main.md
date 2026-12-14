@@ -25,7 +25,7 @@ EU_PhD_Template/
 ├── UNIVERSITIES/
 │   ├── EU.md                       # Country-by-country EU PhD notes & recognition rules
 │   ├── EU_Uni.csv                  # Target EU universities, doctoral schools & funding status
-│   └── Admission_Intel/            # Cached lab peer & university stats from phd-chance-audit
+│   └── Admission_Intel/            # Cached lab peer & university stats from phd-admission-audit
 ├── PROFESSORS/
 │   └── PhD_supervisors_cleaned.csv # Verified PI leads, papers, email drafts & outreach status
 ├── RESEARCH_PROPOSALS/
