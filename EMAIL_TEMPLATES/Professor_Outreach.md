@@ -13,8 +13,8 @@ Reference template: `EMAIL_TEMPLATES/template.txt`
   - Keep it concise and easy to scan so busy supervisors can read it quickly without missing key points.
 - **Paragraph 3 (Direct Questions & Attachment):**
   - Ask:
-    1. Whether they expect to have funded PhD openings (salaried positions, project grants, MSCA, or doctoral school seats) for **[Target Intake]** entry,
-    2. Whether there are specific eligibility requirements or funding routes open to international M.Sc. applicants,
+    1. Whether they expect to have funded PhD openings (salaried positions, project grants, MSCA, or doctoral school seats) for **[2027]** entry,
+    2. Which doctoral school, fellowship, or application route they recommend,
     3. Any guidance on applying or shaping a competitive research proposal / motivation letter.
   - Note `My CV is attached.` on its own separate line (do not include the filename in parentheses).
   - Keep the entire email concise (~150–180 words) and easy to scan for busy supervisors without dropping any key point.
@@ -42,7 +42,7 @@ Dear [Professor/Dr. LastName],
 
 I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at [University/Institute] for [Target Intake] entry.
 
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for 2027 entry, or if there is a specific doctoral school or funding route you would recommend.
 
 Thank you very much for your time and consideration.
 
