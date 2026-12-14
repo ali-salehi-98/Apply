@@ -1,146 +1,766 @@
 # Unsent Professor Outreach Drafts
 
-> Single canonical store for all unsent outreach drafts (synced with `PROFESSORS/PhD_supervisors_cleaned.csv`).
-> Remove an entry once sent and log `try 1` in `PROFESSORS/PhD_supervisors_cleaned.csv`.
+> Single canonical store for all unsent outreach and follow-up drafts (synced with `PROFESSORS/PhD_supervisors_cleaned.csv`).
+> Remove entries once sent and update `feedback` and `last_email_date` in `PROFESSORS/PhD_supervisors_cleaned.csv`.
 
 ---
 
-## 1. Dr. Ivan Masmitja (`ES-CSIC-01`) — ICM-CSIC / UPC (Spain)
-- **To:** `masmitja@icm.csic.es`
-- **Subject:** `Prospective PhD Application: MSCA DN BlueOcean DC12`
-- **Attachment:** `PROFILE/CV_Robotics/CV_Ali_Salehi.pdf`
+## Try 2 Follow-Up Drafts (40 Leads Sent 11–18 Days Ago: `2026-11-26` to `2026-12-03`)
+
+### 1. Prof. Dr. Daniel Cremers (`PRIOR-001`) — Technical University of Munich (TUM)
+- **To:** `cremers@tum.de`
+- **Subject:** `Re: PhD inquiry: computer vision and motion estimation (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21e7188217ed26` | **Last Email:** `2026-11-30`
 
 ```text
-Dear Dr. Masmitja,
+Dear Professor Cremers,
 
-I hold an M.Sc. in Mechatronic Engineering from Amirkabir University of Technology and a B.Sc. in Electrical Engineering (Control Systems) from Isfahan University of Technology, and I am preparing an application for the MSCA DN BlueOcean DC12 position at ICM-CSIC and UPC. Your work on robotics and camera-based strategies for marine monitoring matches my interest in vision-guided autonomous platforms, and I would appreciate your advice before submitting my formal application.
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Technical University of Munich (TUM) for 2027 entry.
 
-In my M.Sc. thesis, I modeled a 2-DOF tracking platform in SolidWorks and Simscape Multibody and implemented computed-torque and sliding mode controllers driven by a Python and OpenCV target-tracking pipeline combining YOLO detection, Lucas-Kanade optical flow, and Kalman filtering. I also worked on mechanical design and integration for an automated operating-room disinfection unit and classified rotor imbalance faults with CNNs and MLPs on vibration data.
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
 
-I would be grateful to know whether you consider my control and visual-tracking background suitable for DC12, whether any specific technical preparation is expected ahead of the December 23 deadline, and whether I meet the eligibility criteria as an international M.Sc. graduate.
-My CV is attached.
-
-Thank you for your time.
+Thank you very much for your time and consideration.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
----
-
-## 2. Prof. Oscar Barambones (`ES-EHU-01`) — UPV/EHU (Spain)
-- **To:** `oscar.barambones@ehu.eus`
-- **Subject:** `Prospective PhD Application`
-- **Attachment:** `PROFILE/CV_Control/CV_Ali_Salehi.pdf`
+### 2. Prof. Dr. Laura Leal-Taixé (DVL group) (`PRIOR-002`) — Technical University of Munich (TUM)
+- **To:** `leal.taixe@tum.de`
+- **Subject:** `Re: PhD inquiry: object tracking and deep learning (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21e7610ef0cc6f` | **Last Email:** `2026-11-30`
 
 ```text
-Dear Professor Barambones,
+Dear Professor Leal-Taixé,
 
-I hold an M.Sc. in Mechatronic Engineering from Amirkabir University of Technology and a B.Sc. in Electrical Engineering (Control Systems) from Isfahan University of Technology, and I plan to apply for a PhD at the University of the Basque Country for Rolling 2027 or Autumn 2027 entry. Your recent work on sliding mode control and industrial control systems aligns closely with my research background, and I would value your advice on whether you would consider supervising an application from me.
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Technical University of Munich (TUM) for 2027 entry.
 
-In my M.Sc. thesis, I derived kinematic and dynamic models for a 2-DOF tracking platform in Simscape Multibody and compared PD with gravity compensation, inverse dynamics, and sliding mode control driven by an OpenCV/YOLO and Kalman-filter tracking loop. Alongside my academic work, I designed PLC and servo control systems for industrial filter-pleating and assembly machines and trained CNN and MLP models for motor fault classification (87.6% test accuracy).
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
 
-I would be grateful to know whether you expect to have funded PhD openings for 2027 entry, which doctoral school or FPI/Basque fellowship routes are open to international M.Sc. applicants, and any guidance on shaping a competitive research proposal.
-My CV is attached.
-
-Thank you for your time.
+Thank you very much for your time and consideration.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
----
-
-## 3. Prof. Jaime S. Cardoso (`PT-FEUP-04`) — FEUP / INESC TEC (Portugal)
-- **To:** `jaime.cardoso@inesctec.pt`
-- **Subject:** `Prospective PhD Application`
-- **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
+### 3. Hadi Jamali-Rad (`PRIOR-005`) — Delft University of Technology
+- **To:** `h.jamalirad@tudelft.nl`
+- **Subject:** `Re: PhD inquiry: deep learning for computer vision (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21e82b0f9af5fc` | **Last Email:** `2026-11-30`
 
 ```text
-Dear Professor Cardoso,
+Dear Dr. Jamali-Rad,
 
-I hold an M.Sc. in Mechatronic Engineering from Amirkabir University of Technology and a B.Sc. in Electrical Engineering (Control Systems) from Isfahan University of Technology, and I plan to apply for a PhD at FEUP and INESC TEC for Rolling 2027 or Autumn 2027 entry. I read with interest your recent 2026 work on DGC-Net for projection-supervised OCTA segmentation, which connects directly to my current retinal imaging research, and I would value your advice on whether you would consider supervising an application from me.
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Delft University of Technology for 2027 entry.
 
-I have completed a collaborative study with an ophthalmologist on Geometric Perfusion Deficit assessment in OCT angiography for diabetic retinopathy, where I built the image preparation, multi-threshold segmentation, and GPD computation pipeline; the manuscript is written and currently under final co-author review prior to submission. Previously, in my M.Sc. thesis, I developed a Python and OpenCV visual detection and tracking pipeline (YOLO, optical flow, and Kalman filtering) coupled to a 2-DOF dynamic platform.
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
 
-I would be grateful to know whether you expect to have funded PhD openings at INESC TEC or via the upcoming 2027 FCT call, whether any specific requirements apply to international M.Sc. applicants, and any guidance on preparing a strong research proposal.
-My CV is attached.
-
-Thank you for your time.
+Thank you very much for your time and consideration.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
----
-
-## 4. Prof. Vítor Santos (`PT-UA-01`) — University of Aveiro / IEETA (Portugal)
-- **To:** `vitor.santos@ua.pt`
-- **Subject:** `Prospective PhD Application`
-- **Attachment:** `PROFILE/CV_Robotics/CV_Ali_Salehi.pdf`
+### 4. Stelios Asteriadis (`PRIOR-006`) — Maastricht University
+- **To:** `stelios.asteriadis@maastrichtuniversity.nl`
+- **Subject:** `Re: PhD inquiry: visual computing and AI for behaviour recognition (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21e77005e0dd1d` | **Last Email:** `2026-11-30`
 
 ```text
-Dear Professor Santos,
+Dear Dr. Asteriadis,
 
-I hold an M.Sc. in Mechatronic Engineering from Amirkabir University of Technology and a B.Sc. in Electrical Engineering (Control Systems) from Isfahan University of Technology, and I plan to apply for a PhD at the University of Aveiro and IEETA for Rolling 2027 or Autumn 2027 entry. Your recent work on YOLO-based target detectors and trackers as well as adaptive robotic grasping aligns closely with my thesis research, and I would value your advice on whether you would consider supervising an application from me.
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Maastricht University for 2027 entry.
 
-In my M.Sc. thesis, I built a Python and OpenCV target-tracking pipeline combining YOLO detection, Lucas-Kanade optical flow, and Kalman filtering to feed reference trajectories to a 2-DOF platform modeled in SolidWorks and Simscape Multibody under inverse dynamics and sliding mode control. I also contributed to mechanical design and integration for an automated operating-room disinfection unit at AUT's Interactive Robotics Lab.
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
 
-I would be grateful to know whether you expect to have funded PhD openings at IEETA or for the 2027 FCT studentship call, which routes are open to international M.Sc. applicants, and any guidance on shaping a competitive research proposal.
-My CV is attached.
-
-Thank you for your time.
+Thank you very much for your time and consideration.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
----
-
-## 5. Dr. Alexandre Krupa (`FR-INR-01`) — Inria Rennes / IRISA (France)
-- **To:** `alexandre.krupa@inria.fr`
-- **Subject:** `Prospective PhD Application`
-- **Attachment:** `PROFILE/CV_Robotics/CV_Ali_Salehi.pdf`
+### 5. Nadieh Khalili (`PRIOR-007`) — Radboud University Nijmegen
+- **To:** `nadieh.khalili@radboudumc.nl`
+- **Subject:** `Re: PhD inquiry: computer vision and deep learning (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21e864f99b8593` | **Last Email:** `2026-11-27`
 
 ```text
-Dear Dr. Krupa,
+Dear Dr. Khalili,
 
-I hold an M.Sc. in Mechatronic Engineering from Amirkabir University of Technology and a B.Sc. in Electrical Engineering (Control Systems) from Isfahan University of Technology, and I plan to apply for a PhD with the Rainbow team at Inria Rennes and IRISA for Rolling 2027 or Autumn 2027 entry. I read with interest your 2026 IEEE RA-L paper on latent space 3D shape servoing with dynamic modeling, which aligns closely with my background in vision-guided control, and I would value your advice on whether you would consider supervising an application from me.
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Radboud University Nijmegen for 2027 entry.
 
-In my M.Sc. thesis, I designed a 2-DOF tracking platform in SolidWorks and Simscape Multibody and implemented computed-torque and sliding mode controllers driven by a Python and OpenCV tracking pipeline (YOLO, optical flow, and Kalman filtering). I have also completed a study on multi-threshold segmentation and Geometric Perfusion Deficit analysis in retinal OCT angiography (manuscript written and under final co-author review prior to submission), and contributed to an automated operating-room disinfection system project.
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
 
-I would be grateful to know whether you expect to have funded PhD openings in 2027, whether any specific eligibility rules apply to international M.Sc. applicants, and any guidance on preparing a competitive research proposal.
-My CV is attached.
-
-Thank you for your time.
+Thank you very much for your time and consideration.
 
 Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
----
-
-## 6. Dr. Sandrine Voros (`FR-UGA-01`) — Université Grenoble Alpes / TIMC (France)
-- **To:** `sandrine.voros@univ-grenoble-alpes.fr`
-- **Subject:** `Prospective PhD Application`
-- **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
+### 6. Esther Bron (`PRIOR-008`) — Erasmus University Rotterdam
+- **To:** `e.bron@erasmusmc.nl`
+- **Subject:** `Re: PhD inquiry: medical image analysis and machine learning, M.Sc. Mechatronics, Amirkabir University`
+- **Thread ID:** `1a21d0dbbae984b5` | **Last Email:** `2026-11-30`
 
 ```text
-Dear Dr. Voros,
+Dear Dr. Bron,
 
-I hold an M.Sc. in Mechatronic Engineering from Amirkabir University of Technology and a B.Sc. in Electrical Engineering (Control Systems) from Isfahan University of Technology, and I plan to apply for a PhD at Université Grenoble Alpes and TIMC for Rolling 2027 or Autumn 2027 entry. Your 2026 IEEE ISBI work on attention-based tracking of ultrasound frames for biopsy navigation aligns closely with my background in medical image analysis and visual tracking, and I would value your advice on whether you would consider supervising an application from me.
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Erasmus University Rotterdam for 2027 entry.
 
-I have completed a collaborative study on retinal OCT angiography for diabetic retinopathy assessment, where I developed the image preparation, multi-threshold segmentation, and Geometric Perfusion Deficit computation pipeline; the manuscript is written and under final supervisor review prior to submission. In my M.Sc. thesis, I also built an OpenCV target-tracking loop (YOLO, optical flow, and Kalman filtering) coupled to a 2-DOF robotic platform, and contributed to an automated operating-room disinfection unit.
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
 
-I would be grateful to know whether you expect to have funded PhD openings in the CAMI team for 2027 entry, whether any specific requirements apply to international M.Sc. applicants, and any guidance on shaping a competitive proposal.
-My CV is attached.
+Thank you very much for your time and consideration.
 
-Thank you for your time.
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 7. Lu Cao (`PRIOR-009`) — Leiden University
+- **To:** `l.cao@liacs.leidenuniv.nl`
+- **Subject:** `Re: PhD inquiry: biomedical image analysis and machine learning (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21e840a0ad327a` | **Last Email:** `2026-11-30`
+
+```text
+Dear Dr. Cao,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Leiden University for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 8. Prof. dr. Theo Gevers (`PRIOR-010`) — Vrije Universiteit Amsterdam
+- **To:** `th.gevers@uva.nl`
+- **Subject:** `Re: PhD inquiry: computer vision and deep learning (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21eadedf48e605` | **Last Email:** `2026-11-30`
+
+```text
+Dear Professor Gevers,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Vrije Universiteit Amsterdam for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 9. Prof. Dr. Rainer Lienhart (`PRIOR-012`) — University of Augsburg
+- **To:** `rainer.lienhart@uni-a.de`
+- **Subject:** `Re: PhD application: computer vision, M.Sc. Mechatronics, Amirkabir University`
+- **Thread ID:** `1a212b098de1ec52` | **Last Email:** `2026-11-26`
+
+```text
+Dear Professor Lienhart,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Augsburg for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 10. Prof. Dr. rer. nat. Michael Möller (`PRIOR-013`) — Universität Siegen
+- **To:** `michael.moeller@uni-siegen.de`
+- **Subject:** `Re: PhD inquiry: model-based and learning-based methods in imaging and vision (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a21eb0bc03c5237` | **Last Email:** `2026-11-30`
+
+```text
+Dear Professor Möller,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Siegen for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 11. Prof. Dr.-Ing. Gangolf Hirtz (`PRIOR-016`) — TU Chemnitz
+- **To:** `g.hirtz@etit.tu-chemnitz.de`
+- **Subject:** `Re: PhD inquiry: computer vision and signal processing (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a22229ff0097684` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Hirtz,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at TU Chemnitz for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 12. Prof. Dr. Marc Ebner (`PRIOR-017`) — University of Greifswald
+- **To:** `marc.ebner@uni-greifswald.de`
+- **Subject:** `Re: PhD application: visual navigation (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a22432d4f168d28` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Ebner,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Greifswald for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 13. Prof. Dr. Andreas Hein (`PRIOR-018`) — Universität Oldenburg
+- **To:** `andreas.hein@uol.de`
+- **Subject:** `Re: PhD inquiry: applied AI for industrial and medical systems (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a222329d7a790ce` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Hein,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Oldenburg for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 14. Prof. Dr.-Ing. Britta Wrede (`PRIOR-020`) — Bielefeld University
+- **To:** `bwrede3@uni-bielefeld.de`
+- **Subject:** `Re: PhD inquiry: medical assistance systems and AI (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a2243a4c78b2020` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Wrede,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Bielefeld University for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 15. Jun.-Prof. Dr. Kira Maag (`PRIOR-021`) — Heinrich Heine University Düsseldorf
+- **To:** `kira.maag@hhu.de`
+- **Subject:** `Re: PhD inquiry: reliable perception and uncertainty in computer vision (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a2243b9df893713` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Maag,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Heinrich Heine University Düsseldorf for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 16. Prof. Dr. Sören Pirk (`PRIOR-028`) — Kiel University
+- **To:** `sp@informatik.uni-kiel.de`
+- **Subject:** `Re: PhD inquiry: embodied AI and robotics – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a2246181a309237` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Pirk,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Kiel University for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 17. Prof. Dr.-Ing. Daniel Sonntag (`PRIOR-029`) — Universität Oldenburg
+- **To:** `daniel.sonntag@uol.de`
+- **Subject:** `Re: PhD inquiry: applied AI for industrial and medical systems (M.Sc. Mechatronics, Amirkabir University)`
+- **Thread ID:** `1a2223de232adc97` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Sonntag,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Oldenburg for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 18. Prof. Dr. rer. nat. habil. Timo Ropinski (`PRIOR-039`) — Ulm University
+- **To:** `timo.ropinski@uni-ulm.de`
+- **Subject:** `Re: PhD inquiry: deep learning for computer vision and medical imaging – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic) `
+- **Thread ID:** `1a22791c533f9744` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Ropinski,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Ulm University for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 19. Prof. Dr.-Ing. Margret Keuper (`PRIOR-040`) — Universität Mannheim
+- **To:** `keuper@uni-mannheim.de`
+- **Subject:** `Re: PhD inquiry: motion estimation, tracking and reliable deep learning – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22c12fabccb7f5` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Keuper,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Mannheim for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 20. Wand, Michael (`PRIOR-041`) — Johannes Gutenberg University Mainz
+- **To:** `wandm@uni-mainz.de`
+- **Subject:** `Re: PhD inquiry: machine learning and dynamical systems – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22c16edfb16bee` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Wand,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Johannes Gutenberg University Mainz for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 21. Dr.-Ing. Daniel Weber (`PRIOR-043`) — Leibniz University Hannover
+- **To:** `daniel.weber@imes.uni-hannover.de`
+- **Subject:** `Re: PhD inquiry: medical imaging, AI-based diagnostics and surgical assistance – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22c7048ad51f33` | **Last Email:** `2026-12-02`
+
+```text
+Dear Dr. Weber,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Leibniz University Hannover for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 22. Prof. Jesus Tordesillas (`PRIOR-045`) — Comillas Pontifical University
+- **To:** `jtordesillas@comillas.edu`
+- **Subject:** `Re: PhD application: learning-based navigation (TRAIL, Comillas-ICAI)`
+- **Thread ID:** `1a214afd7976adfa` | **Last Email:** `2026-11-26`
+
+```text
+Dear Professor Tordesillas,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Comillas Pontifical University for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 23. Dr.-Ing. Heiko Hamann (`PRIOR-047`) — Universität Konstanz
+- **To:** `heiko.hamann@uni-konstanz.de`
+- **Subject:** `Re: PhD inquiry: vision-based robotics and learning for robot systems – M.Sc. Mechatronics, Amirkabir University, Tehran Polytechnic`
+- **Thread ID:** `1a22c8c66dcea0de` | **Last Email:** `2026-12-02`
+
+```text
+Dear Professor Hamann,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Konstanz for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 24. Dr.-Ing. Sebastian Houben (`PRIOR-048`) — Ruhr-Universität Bochum / H-BRS
+- **To:** `sebastian.houben@h-brs.de`
+- **Subject:** `Re: PhD inquiry: robot vision and learning-based robot control – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22c8d819c0f60a` | **Last Email:** `2026-12-02`
+
+```text
+Dear Professor Houben,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Ruhr-Universität Bochum / H-BRS for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 25. Gemma Roig, Prof. Dr. (`PRIOR-049`) — Goethe University Frankfurt
+- **To:** `roignoguera@em.uni-frankfurt.de`
+- **Subject:** `Re: PhD inquiry: deep learning for computer vision and biomedical applications – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22c90e4d59c71c` | **Last Email:** `2026-12-02`
+
+```text
+Dear Professor Roig,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Goethe University Frankfurt for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 26. Prof. Dr. Benjamin Risse (`PRIOR-050`) — University of Münster
+- **To:** `b.risse@uni-muenster.de`
+- **Subject:** `Re: PhD inquiry: computer vision, object tracking and medical image analysis – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22c9245b7f4ec1` | **Last Email:** `2026-12-02`
+
+```text
+Dear Professor Risse,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Münster for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 27. Andrés Bruhn (`PRIOR-052`) — Universität Stuttgart
+- **To:** `andres.bruhn@vis.uni-stuttgart.de`
+- **Subject:** `Re: PhD inquiry: optical flow, motion estimation and computer vision – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22ea133f9e6c36` | **Last Email:** `2026-12-02`
+
+```text
+Dear Professor Bruhn,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Stuttgart for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 28. Prof. Dr. Sc. Simone Schaub-Meyer (`PRIOR-055`) — TU Darmstadt
+- **To:** `simone.schaub@visinf.tu-darmstadt.de`
+- **Subject:** `Re: PhD inquiry: image and video analysis, motion and interpretable models – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a236a0ecf55729f` | **Last Email:** `2026-12-03`
+
+```text
+Dear Professor Schaub-Meyer,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at TU Darmstadt for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 29. Senya Polikovsky (`PRIOR-058`) — Max Planck Institute / University of Tübingen
+- **To:** `senya.polikovsky@tuebingen.mpg.de`
+- **Subject:** `Re: PhD inquiry: WeGaze project, multi-camera systems and gaze estimation – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a236a5d7353f903` | **Last Email:** `2026-12-03`
+
+```text
+Dear Dr. Polikovsky,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Max Planck Institute / University of Tübingen for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 30. Dr Kai-Fung Chu (`PRIOR-059`) — University of Bristol *(UK / Non-EU — skip if EU only)*
+- **To:** `kaifung.chu@bristol.ac.uk`
+- **Subject:** `Re: PhD candidate enquiry: Bristol scholarship 2027/28 (profiles (b) and (c))`
+- **Thread ID:** `1a230fdb3ba316e8` | **Last Email:** `2026-12-01`
+
+```text
+Dear Dr. Chu,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Bristol for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 31. Prof. Dr. Vahid Babaei (`PRIOR-062`) — Universität Bonn
+- **To:** `vbabaei@uni-bonn.de`
+- **Subject:** `Re: PhD inquiry: machine learning and physics-based simulation for engineering design – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a236bb99b240a66` | **Last Email:** `2026-12-03`
+
+```text
+Dear Professor Babaei,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Bonn for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 32. Prof. Dr. Björn Andres (`PRIOR-063`) — TU Dresden
+- **To:** `bjoern.andres@tu-dresden.de`
+- **Subject:** `Re: PhD inquiry: machine learning for computer vision, tracking and biomedical image analysis – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a236bf2bd2109bb` | **Last Email:** `2026-12-03`
+
+```text
+Dear Professor Andres,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at TU Dresden for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 33. Olaf Hellwich (`PRIOR-064`) — TU Berlin
+- **To:** `olaf.hellwich@tu-berlin.de`
+- **Subject:** `Re: PhD inquiry: computer vision for perception-action systems – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a236c05b66db561` | **Last Email:** `2026-12-03`
+
+```text
+Dear Professor Hellwich,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at TU Berlin for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 34. Prof. Dr.-Ing. Peter Eisert (`PRIOR-065`) — Humboldt-Universität zu Berlin
+- **To:** `peter.eisert@hu-berlin.de`
+- **Subject:** `Re: PhD inquiry: computer vision, real-time image processing and medical imaging – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a238575ea89e911` | **Last Email:** `2026-12-03`
+
+```text
+Dear Professor Eisert,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Humboldt-Universität zu Berlin for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 35. Prof. Dr.-Ing. Rainer Stiefelhagen (`PRIOR-066`) — Karlsruhe Institute of Technology (KIT)
+- **To:** `rainer.stiefelhagen@kit.edu`
+- **Subject:** `Re: PhD inquiry: computer vision for human perception and human-friendly robots – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a238496d9fcb029` | **Last Email:** `2026-12-03`
+
+```text
+Dear Professor Stiefelhagen,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Karlsruhe Institute of Technology (KIT) for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 36. apl. Prof. Dr. Ralf Mikut (`PRIOR-067`) — Karlsruhe Institute of Technology (KIT)
+- **To:** `ralf.mikut@kit.edu`
+- **Subject:** `Re: PhD inquiry: machine learning for image analysis, tracking and biomedical imaging – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a2385173d02cfe3` | **Last Email:** `2026-12-03`
+
+```text
+Dear Professor Mikut,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Karlsruhe Institute of Technology (KIT) for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 37. Prof. Dr. Bastian Leibe (`PRIOR-068`) — RWTH Aachen University
+- **To:** `leibe@vision.rwth-aachen.de`
+- **Subject:** `Re: PhD inquiry: computer vision, tracking and perception for robots – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a2384bc3f79cb98` | **Last Email:** `2026-12-03`
+
+```text
+Dear Professor Leibe,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at RWTH Aachen University for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 38. Karl Rohr (`PRIOR-071`) — Heidelberg University
+- **To:** `k.rohr@uni-heidelberg.de`
+- **Subject:** `Re: PhD inquiry: biomedical image analysis, tracking and deep learning – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a23846cf1c338ea` | **Last Email:** `2026-12-03`
+
+```text
+Dear Professor Rohr,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Heidelberg University for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 39. Tim Fingscheidt (`PRIOR-098`) — TU Braunschweig
+- **To:** `t.fingscheidt@tu-bs.de`
+- **Subject:** `Re: PhD inquiry: machine learning for perception and signal processing – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a230e8aff5c0cc9` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Fingscheidt,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at TU Braunschweig for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### 40. Dorit Merhof (`PRIOR-099`) — University of Regensburg
+- **To:** `dorit.merhof@ur.de`
+- **Subject:** `Re: PhD inquiry: biomedical image analysis and deep learning – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
+- **Thread ID:** `1a22452ad03be0fa` | **Last Email:** `2026-12-01`
+
+```text
+Dear Professor Merhof,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Regensburg for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
 
 Kind regards,
 Ali Salehi
