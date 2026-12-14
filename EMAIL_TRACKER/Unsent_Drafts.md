@@ -9,6 +9,7 @@
 ## 1. Ruprecht Karls University Heidelberg (7 Drafts)
 
 ### [DE-HD-01] Prof. Dr. Essameddin Badreddin
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `badreddin@ziti.uni-heidelberg.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Control/CV_Ali_Salehi.pdf`
@@ -31,6 +32,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-HD-02] Prof. Dr. Peer Fischer
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `peer.fischer@uni-heidelberg.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Robotics/CV_Ali_Salehi.pdf`
@@ -53,6 +55,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-HD-03] Prof. Dr. Christoph Schnörr
+- **Wave:** `Wave 2` *(Hold until Mon 2026-12-21 or Jan 4–5, 2027)*
 - **To:** `schnoerr@math.uni-heidelberg.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -75,6 +78,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-HD-04] Prof. Dr. Klaus Maier-Hein
+- **Wave:** `Wave 2` *(Hold until Mon 2026-12-21 or Jan 4–5, 2027)*
 - **To:** `k.maier-hein@dkfz-heidelberg.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -97,6 +101,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-HD-05] Prof. Dr. Carsten Rother
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `carsten.rother@iwr.uni-heidelberg.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -119,6 +124,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-HD-06] Prof. Dr. Fred A. Hamprecht
+- **Wave:** `Wave 2` *(Hold until Mon 2026-12-21 or Jan 4–5, 2027)*
 - **To:** `fred.hamprecht@iwr.uni-heidelberg.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -141,6 +147,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-HD-07] Prof. Dr. Lena Maier-Hein
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `l.maier-hein@dkfz-heidelberg.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -165,6 +172,7 @@ ali.salehi.eng.98@gmail.com
 ## 2. University of Munich — LMU Munich (4 Drafts)
 
 ### [DE-LMU-01] Prof. Dr. Volker Schmid
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `volker.schmid@stat.uni-muenchen.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -187,6 +195,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-LMU-02] Prof. Dr. Bernd Bischl
+- **Wave:** `Wave 2` *(Hold until Mon 2026-12-21 or Jan 4–5, 2027)*
 - **To:** `bernd.bischl@stat.uni-muenchen.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -209,6 +218,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-LMU-03] Prof. Dr. Michael Ingrisch
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `michael.ingrisch@med.uni-muenchen.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -231,6 +241,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-LMU-04] Prof. Dr. Ali Ertürk
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `ali.erturk@helmholtz-munich.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -255,6 +266,7 @@ ali.salehi.eng.98@gmail.com
 ## 3. Technical University of Munich — TUM (13 Drafts)
 
 ### [DE-TUM-01] Prof. Dr.-Ing. Birgit Vogel-Heuser
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `vogel-heuser@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Automation/CV_Ali_Salehi.pdf`
@@ -277,6 +289,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-02] Prof. Dr.-Ing. Martin Buss
+- **Wave:** `Wave 2` *(Hold until Mon 2026-12-21 or Jan 4–5, 2027)*
 - **To:** `mb@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Control/CV_Ali_Salehi.pdf`
@@ -299,6 +312,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-03] Prof. Dr.-Ing. Matthias Althoff
+- **Wave:** `Wave 2` *(Hold until Mon 2026-12-21 or Jan 4–5, 2027)*
 - **To:** `althoff@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Control/CV_Ali_Salehi.pdf`
@@ -321,6 +335,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-04] Prof. Dr. Angela P. Schoellig
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `angela.schoellig@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Robotics/CV_Ali_Salehi.pdf`
@@ -343,6 +358,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-05] Prof. Dr. Lorenzo Masia
+- **Wave:** `Wave 2` *(Hold until Mon 2026-12-21 or Jan 4–5, 2027)*
 - **To:** `lorenzo.masia@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Robotics/CV_Ali_Salehi.pdf`
@@ -365,6 +381,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-06] Prof. Dr. Christian Wachinger
+- **Wave:** `Wave 2` *(Hold until Mon 2026-12-21 or Jan 4–5, 2027)*
 - **To:** `christian@ai-med.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -387,6 +404,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-07] Prof. Dr.-Ing. Sandra Hirche
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `hirche@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Control/CV_Ali_Salehi.pdf`
@@ -409,6 +427,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-08] Prof. Dr. Nassir Navab
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `nassir.navab@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Robotics/CV_Ali_Salehi.pdf`
@@ -431,6 +450,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-09] Prof. Dr. Stefan Leutenegger
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `stefan.leutenegger@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Robotics/CV_Ali_Salehi.pdf`
@@ -453,6 +473,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-10] Prof. Dr.-Ing. Johannes Betz
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `johannes.betz@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Control/CV_Ali_Salehi.pdf`
@@ -475,6 +496,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-11] Prof. Dr. Daniel Rückert
+- **Wave:** `Wave 1` *(Send Tue 2026-12-15, 08:30–10:00 CET)*
 - **To:** `daniel.rueckert@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Computer_Vision/CV_Ali_Salehi.pdf`
@@ -497,6 +519,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-12] Prof. Dr. Gordon Cheng
+- **Wave:** `Wave 2` *(Hold until Mon 2026-12-21 or Jan 4–5, 2027)*
 - **To:** `gordon@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Robotics/CV_Ali_Salehi.pdf`
@@ -519,6 +542,7 @@ ali.salehi.eng.98@gmail.com
 ---
 
 ### [DE-TUM-13] Prof. Dr. Alin Albu-Schäffer
+- **Wave:** `Wave 2` *(Hold until Mon 2026-12-21 or Jan 4–5, 2027)*
 - **To:** `alin.albu-schaeffer@tum.de`
 - **Subject:** `Prospective PhD Application from Tehran Polytechnic`
 - **Attachment:** `PROFILE/CV_Robotics/CV_Ali_Salehi.pdf`
