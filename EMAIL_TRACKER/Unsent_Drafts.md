@@ -146,3 +146,349 @@ Kind regards,
 Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
+
+---
+
+## Try 2 Follow-Up Drafts (Batch 1 — 18 Control / Robotics / Automation Leads)
+
+### T2-1. dr. Giulio Dagnino () — University of Twente
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Dr. Dagnino,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Twente for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-2. dr. ir. Wesley Roozing () — University of Twente
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Dr. Roozing,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Twente for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-3. S.H. (Hamidreza) Mohades Kasaei, PhD () — University of Groningen
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Dr. Kasaei,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Groningen for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-4. Dr.-Ing. Julia Timmermann () — Universität Paderborn
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Dr. Timmermann,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Paderborn for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-5. Prof. Dr. rer. nat. Bernhard Sick () — Universität Kassel
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Sick,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Kassel for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-6. Prof. Dr. rer. nat. Klaus Neumann () — Bielefeld University
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Neumann,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Bielefeld University for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-7. Prof. Dr. Torsten Bertram () — TU Dortmund University
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Bertram,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at TU Dortmund University for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-8. Prof. Dr.-Ing. Sebastian Zug () — Technische Universität Bergakademie Freiberg
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Zug,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Technische Universität Bergakademie Freiberg for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-9. Univ.Prof. Dr.-Ing. Robert Weidner () — Technische Universität Bergakademie Freiberg
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Weidner,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Technische Universität Bergakademie Freiberg for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-10. Prof. Dr. Dr. h.c. Frank Kirchner () — Universität Bremen
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Kirchner,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Bremen for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-11. Prof. Dr. Dominik Henrich () — University of Bayreuth
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Henrich,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Bayreuth for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-12. Prof. Dr. Andreas Nüchter () — Julius-Maximilians-Universität Würzburg
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Nüchter,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Julius-Maximilians-Universität Würzburg for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-13. Alexander Verl () — Universität Stuttgart
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Verl,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Universität Stuttgart for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-14. Florentin Wörgötte () — University of Göttingen
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Wörgötter,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Göttingen for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-15. Prof. Dr.-Ing. Philipp Beckerle () — Friedrich-Alexander-Universität Erlangen-Nürnberg
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Beckerle,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Friedrich-Alexander-Universität Erlangen-Nürnberg for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-16. Erik Kyrkjebø () — Western Norway University of Applied Sciences
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Kyrkjebø,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Western Norway University of Applied Sciences for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-17. Ali Poursina () — University of Agder
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Poursina,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Agder for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
+
+### T2-18. Annette Stahl () — Norwegian University of Science & Technology
+- **To:** 
+- **Subject:** 
+- **Thread ID:**  *(reply in original thread; no extra attachment needed)*
+
+```text
+Dear Professor Stahl,
+
+I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at Norwegian University of Science & Technology for 2027 entry.
+
+I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
+
+Thank you very much for your time and consideration.
+
+Kind regards,
+Ali Salehi
+ali.salehi.eng.98@gmail.com
+```
