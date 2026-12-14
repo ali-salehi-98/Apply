@@ -70,6 +70,9 @@ Tracks every active program from `APPLY_TODO.md` using exactly **3 modes**:
 | `#BG-INSAIT-ROLL` | **INSAIT Sofia** — *INSAIT Doctoral Program* | Bulgaria | `Rolling` | **1. Professor Only** | 2–3 | Portal emails referees directly ([insait.ai](https://insait.ai)). |
 | `#DE-FZJ-IAS8-ROLL` | **FZJ (IAS-8)** — *Bayesian DL in Microscopy* | Germany | `Rolling` | **3. Hybrid** | 2 | FZJ portal; referee contacts or optional PDF ([jobs.fz-juelich.de](https://jobs.fz-juelich.de)). |
 | `#DE-FZJ-IAS9-ROLL` | **FZJ (IAS-9)** — *Active Learning for Scientific Imaging* | Germany | `Rolling` | **3. Hybrid** | 2 | FZJ portal; referee contacts or optional PDF ([jobs.fz-juelich.de](https://jobs.fz-juelich.de)). |
+| `#HEIDELBERG-RTG3270-0701` | **Heidelberg / EMBL / DKFZ** — *DFG RTG 3270: Generative AI in the Sciences* | Germany | `2027-01-07` | **3. Hybrid** | 2 | Online portal; provide names & contact details of 2 referees ([rtg3270.uni-heidelberg.de](https://rtg3270.uni-heidelberg.de/)). |
+| `#TUM-LSY-ROLL` | **TUM (LSY)** — *Learning-Based Control & Safe Robotics* | Germany | `Rolling` | **3. Hybrid** | 2 | Email/chair application; referee contacts or optional PDF ([ce.cit.tum.de/lsy](https://www.ce.cit.tum.de/lsy/open-positions/open-phd-positions/)). |
+| `#TUM-AVS-ROLL` | **TUM (AVS / MIRMI)** — *Autonomous Vehicle Systems & Mobile Robotics* | Germany | `Rolling` | **3. Hybrid** | 2 | Chair application (`application.avs@ed.tum.de`); referee contacts ([mos.ed.tum.de/en/avs](https://www.mos.ed.tum.de/en/avs/)). |
 
 ---
 
