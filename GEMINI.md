@@ -22,7 +22,7 @@ description: Always-on workspace rules for an EU MSc-to-PhD application project.
 ## 2. Target Eligibility & Recognition Rule (EU)
 - Target **MSc → PhD** positions, doctoral schools, and funded programmes across the **European Union (EU)** (per `PROFILE/Preferences.md` and `UNIVERSITIES/EU_Uni.csv`).
 - **Optional Recognition Filter (e.g., Iran MSRT Group A & B):** If `PROFILE/Preferences.md` specifies that MSRT-approved universities (Group A / Group B) are required, **only** target, recommend, add, or email universities on that approved list; otherwise, target any accredited EU university/research institute matching `PROFILE/Preferences.md`.
-- **Current Recognition Setting:** Prefer MSRT 2027 Group A/B universities (`UNIVERSITIES/EU_Uni.csv` — 379 universities across 15 European countries, prioritizing Germany, Netherlands, Switzerland, Nordics, Belgium, Austria, France, Italy), plus top European research institutes (Max Planck, Fraunhofer, Helmholtz, Inria, CNRS, imec).
+- **Current Recognition Setting:** **Schengen + Fully Funded** is the primary requirement (university rank is not a barrier). Target **all** accredited Schengen universities and research institutes (Max Planck, Fraunhofer, Helmholtz, Inria, CNRS, imec, CWI, TNO, etc.) offering fully funded M.Sc. → PhD positions across the target tracks.
 
 ## 3. Professor Outreach & Follow-Up Rules
 - Follow `EMAIL_TEMPLATES/Professor_Outreach.md`, referencing **at least one specific recent paper/project** of the professor.
