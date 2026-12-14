@@ -5,7 +5,7 @@
 
 ---
 
-## Try 2 Follow-Up Drafts (40 Leads Sent 11–18 Days Ago: `2026-11-26` to `2026-12-03`)
+## Try 2 Follow-Up Drafts (39 Leads Sent 11–18 Days Ago: `2026-11-26` to `2026-12-03`)
 
 ### 1. Prof. Dr. Daniel Cremers (`PRIOR-001`) — Technical University of Munich (TUM)
 - **To:** `cremers@tum.de`
@@ -558,26 +558,7 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 30. Dr Kai-Fung Chu (`PRIOR-059`) — University of Bristol *(UK / Non-EU — skip if EU only)*
-- **To:** `kaifung.chu@bristol.ac.uk`
-- **Subject:** `Re: PhD candidate enquiry: Bristol scholarship 2027/28 (profiles (b) and (c))`
-- **Thread ID:** `1a230fdb3ba316e8` | **Last Email:** `2026-12-01`
-
-```text
-Dear Dr. Chu,
-
-I hope this message finds you well. I am writing to kindly follow up on my earlier email regarding a prospective PhD position in your group at University of Bristol for 2027 entry.
-
-I understand this is a busy time of year, so I would be very grateful for a brief note on whether you expect to have funded PhD openings for international M.Sc. applicants, or if there is a specific doctoral school or funding route you would recommend.
-
-Thank you very much for your time and consideration.
-
-Kind regards,
-Ali Salehi
-ali.salehi.eng.98@gmail.com
-```
-
-### 31. Prof. Dr. Vahid Babaei (`PRIOR-062`) — Universität Bonn
+### 30. Prof. Dr. Vahid Babaei (`PRIOR-062`) — Universität Bonn
 - **To:** `vbabaei@uni-bonn.de`
 - **Subject:** `Re: PhD inquiry: machine learning and physics-based simulation for engineering design – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a236bb99b240a66` | **Last Email:** `2026-12-03`
@@ -596,7 +577,7 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 32. Prof. Dr. Björn Andres (`PRIOR-063`) — TU Dresden
+### 31. Prof. Dr. Björn Andres (`PRIOR-063`) — TU Dresden
 - **To:** `bjoern.andres@tu-dresden.de`
 - **Subject:** `Re: PhD inquiry: machine learning for computer vision, tracking and biomedical image analysis – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a236bf2bd2109bb` | **Last Email:** `2026-12-03`
@@ -615,7 +596,7 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 33. Olaf Hellwich (`PRIOR-064`) — TU Berlin
+### 32. Olaf Hellwich (`PRIOR-064`) — TU Berlin
 - **To:** `olaf.hellwich@tu-berlin.de`
 - **Subject:** `Re: PhD inquiry: computer vision for perception-action systems – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a236c05b66db561` | **Last Email:** `2026-12-03`
@@ -634,7 +615,7 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 34. Prof. Dr.-Ing. Peter Eisert (`PRIOR-065`) — Humboldt-Universität zu Berlin
+### 33. Prof. Dr.-Ing. Peter Eisert (`PRIOR-065`) — Humboldt-Universität zu Berlin
 - **To:** `peter.eisert@hu-berlin.de`
 - **Subject:** `Re: PhD inquiry: computer vision, real-time image processing and medical imaging – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a238575ea89e911` | **Last Email:** `2026-12-03`
@@ -653,7 +634,7 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 35. Prof. Dr.-Ing. Rainer Stiefelhagen (`PRIOR-066`) — Karlsruhe Institute of Technology (KIT)
+### 34. Prof. Dr.-Ing. Rainer Stiefelhagen (`PRIOR-066`) — Karlsruhe Institute of Technology (KIT)
 - **To:** `rainer.stiefelhagen@kit.edu`
 - **Subject:** `Re: PhD inquiry: computer vision for human perception and human-friendly robots – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a238496d9fcb029` | **Last Email:** `2026-12-03`
@@ -672,7 +653,7 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 36. apl. Prof. Dr. Ralf Mikut (`PRIOR-067`) — Karlsruhe Institute of Technology (KIT)
+### 35. apl. Prof. Dr. Ralf Mikut (`PRIOR-067`) — Karlsruhe Institute of Technology (KIT)
 - **To:** `ralf.mikut@kit.edu`
 - **Subject:** `Re: PhD inquiry: machine learning for image analysis, tracking and biomedical imaging – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a2385173d02cfe3` | **Last Email:** `2026-12-03`
@@ -691,7 +672,7 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 37. Prof. Dr. Bastian Leibe (`PRIOR-068`) — RWTH Aachen University
+### 36. Prof. Dr. Bastian Leibe (`PRIOR-068`) — RWTH Aachen University
 - **To:** `leibe@vision.rwth-aachen.de`
 - **Subject:** `Re: PhD inquiry: computer vision, tracking and perception for robots – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a2384bc3f79cb98` | **Last Email:** `2026-12-03`
@@ -710,7 +691,7 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 38. Karl Rohr (`PRIOR-071`) — Heidelberg University
+### 37. Karl Rohr (`PRIOR-071`) — Heidelberg University
 - **To:** `k.rohr@uni-heidelberg.de`
 - **Subject:** `Re: PhD inquiry: biomedical image analysis, tracking and deep learning – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a23846cf1c338ea` | **Last Email:** `2026-12-03`
@@ -729,7 +710,7 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 39. Tim Fingscheidt (`PRIOR-098`) — TU Braunschweig
+### 38. Tim Fingscheidt (`PRIOR-098`) — TU Braunschweig
 - **To:** `t.fingscheidt@tu-bs.de`
 - **Subject:** `Re: PhD inquiry: machine learning for perception and signal processing – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a230e8aff5c0cc9` | **Last Email:** `2026-12-01`
@@ -748,7 +729,7 @@ Ali Salehi
 ali.salehi.eng.98@gmail.com
 ```
 
-### 40. Dorit Merhof (`PRIOR-099`) — University of Regensburg
+### 39. Dorit Merhof (`PRIOR-099`) — University of Regensburg
 - **To:** `dorit.merhof@ur.de`
 - **Subject:** `Re: PhD inquiry: biomedical image analysis and deep learning – M.Sc. Mechatronics, Amirkabir University (Tehran Polytechnic)`
 - **Thread ID:** `1a22452ad03be0fa` | **Last Email:** `2026-12-01`
