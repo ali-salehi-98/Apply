@@ -40,5 +40,5 @@
 
 ## 6. Referees
 1. **Dr. Mohammad A. Khosravi**, Associate Professor, Dept. of Electrical Engineering, Amirkabir University of Technology, `m.a.khosravi@aut.ac.ir` (M.Sc. Thesis Supervisor, Project Advisor & TA Supervisor)
-2. **Dr. Abdolreza Ohadi**, Professor, Faculty of Electrical Engineering, Amirkabir University of Technology, `a_r_ohadi@aut.ac.ir`
+2. **Dr. Abdolreza Ohadi**, Professor, Department of Mechanical Engineering, Amirkabir University of Technology, `a_r_ohadi@aut.ac.ir`
 3. *(3rd referee pending — looking for additional referee)*
