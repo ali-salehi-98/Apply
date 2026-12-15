@@ -13,7 +13,7 @@
   - **Years:** Sep. 2022 – Sep. 2025 (Graduated: 2025-09-20)
   - **GPA:** `15.93 / 20.00` (Core Courses: `16.19 / 20.00`; Advanced Robotics: `17.50`, Computational Intelligence: `18.50`, Mechatronics II: `17.10`, Industrial IoT: `16.30`, System Identification: `15.25`)
   - **Thesis Title & Summary:** *Modeling and Control of a Tracking Platform with Object Detection Capability* — Designed a 2-DOF tracking platform in SolidWorks, transferred the CAD assembly to Simscape Multibody, derived kinematic/dynamic models, implemented PD with gravity compensation, inverse dynamics (computed-torque), and sliding mode control in simulation, and built a Python/OpenCV target-tracking pipeline (YOLO detection, click-based selection, Lucas–Kanade optical flow, Kalman filter) feeding the tracked center as the controller reference.
-  - **Supervisor:** Dr. Mohammad A. Khosravi
+  - **Supervisors:** Dr. Mohammad A. Khosravi, Dr. Abdolreza Ohadi
 - **B.Sc. Degree:**
   - **Field:** B.Sc. in Electrical Engineering (Control Systems)
   - **University:** Isfahan University of Technology (IUT), Dept. of Electrical & Computer Engineering, Isfahan, Iran

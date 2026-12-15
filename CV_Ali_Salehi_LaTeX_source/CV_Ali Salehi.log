@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.10.24)  15 DEC 2026 14:11
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.10.24)  15 DEC 2026 14:20
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -480,11 +480,11 @@ Package rerunfilecheck Info: File `"CV_Ali Salehi".out' has not changed.
 (rerunfilecheck)             Checksum: 96B8932C0809018A25106D197F3CE937;1296.
  ) 
 Here is how much of TeX's memory you used:
- 12549 strings out of 474116
- 195376 string characters out of 5747716
+ 12550 strings out of 474116
+ 195385 string characters out of 5747716
  1954190 words of memory out of 5000000
  34584 multiletter control sequences out of 15000+600000
- 597115 words of font info for 166 fonts, out of 8000000 for 9000
+ 597163 words of font info for 167 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,11n,79p,1012b,576s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><c:/texl
@@ -492,7 +492,7 @@ ive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb><c:/texlive/2024/t
 exmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb><c:/texlive/2024/texmf-dist/fonts
 /type1/urw/helvetic/uhvr8a.pfb><c:/texlive/2024/texmf-dist/fonts/type1/urw/helv
 etic/uhvro8a.pfb>
-Output written on "CV_Ali Salehi.pdf" (2 pages, 60492 bytes).
+Output written on "CV_Ali Salehi.pdf" (2 pages, 60507 bytes).
 PDF statistics:
  82 PDF objects out of 1000 (max. 8388607)
  67 compressed objects within 1 object stream
