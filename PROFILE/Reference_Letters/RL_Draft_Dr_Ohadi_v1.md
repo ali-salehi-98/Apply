@@ -1,3 +1,4 @@
+
 [Official University Letterhead]
 
 Date: [Month DD, YYYY]
@@ -8,7 +9,7 @@ Re: Letter of Recommendation for Mr. Ali Salehi
 
 Dear Sir/Madam,
 
-I am writing to recommend Mr. Ali Salehi for admission to your doctoral program. I am a Professor in the Department of Mechanical Engineering at Amirkabir University of Technology (Tehran Polytechnic), where I served as the co-advisor for Ali's M.Sc. thesis in Mechatronic Engineering, "Modeling and Control of a Tracking Platform with Object Detection Capability" (completed in September 2025).
+I am writing to recommend Mr. Ali Salehi for admission to your doctoral program. I am a Professor in the Department of Mechanical Engineering at Amirkabir University of Technology (Tehran Polytechnic), where I supervised Ali's M.Sc. thesis in Mechatronic Engineering, "Modeling and Control of a Tracking Platform with Object Detection Capability" (completed in September 2025).
 
 Throughout his thesis research, Ali and I held regular biweekly progress meetings. He attended every session without exception and came prepared to walk through his latest results. In the early stages, he presented the 2-DOF tracking platform he designed in SolidWorks and its transfer to Simscape Multibody for kinematic and dynamic modeling. He then moved to controller design and comparison, implementing PD control with gravity compensation, inverse dynamics, and sliding mode control in simulation. Whenever I raised questions about modeling assumptions or transient response, he explained his reasoning clearly and returned two weeks later with updated plots and verification runs.
 
