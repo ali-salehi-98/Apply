@@ -74,6 +74,11 @@ Tracks every active program from `APPLY_TODO.md` using exactly **3 modes**:
 | `#TUM-LSY-ROLL` | **TUM (LSY)** — *Learning-Based Control & Safe Robotics* | Germany | `Rolling` | **3. Hybrid** | 2 | Email/chair application; referee contacts or optional PDF ([ce.cit.tum.de/lsy](https://www.ce.cit.tum.de/lsy/open-positions/open-phd-positions/)). |
 | `#TUM-AVS-ROLL` | **TUM (AVS / MIRMI)** — *Autonomous Vehicle Systems & Mobile Robotics* | Germany | `Rolling` | **3. Hybrid** | 2 | Chair application (`application.avs@ed.tum.de`); referee contacts ([mos.ed.tum.de/en/avs](https://www.mos.ed.tum.de/en/avs/)). |
 
+| `#DE-RWTH-PHYSAI-3112` | **RWTH Aachen (Physical AI Lab)** | Germany | `2026-12-31` | **1. Professor Only** | 0–2 | Email `application@lfb.rwth-aachen.de` (CV, transcripts, research statement; no RL required upfront). |
+| `#DE-BONN-HRL-ROLL` | **Univ. of Bonn (HRL)** | Germany | `Rolling` | **3. Hybrid** | 2 | Contact info for referees in portal ([hrl.uni-bonn.de/jobs/application](https://www.hrl.uni-bonn.de/jobs/application)). |
+| `#DE-FREIBURG-RLL-ROLL` | **Univ. of Freiburg (RLL)** | Germany | `Rolling` | **1. Professor Only** | 0–2 | Single PDF (CV, statement, transcripts) to `rl-apply@cs.uni-freiburg.de` ([rl.uni-freiburg.de](https://rl.uni-freiburg.de/)). |
+| `#DE-KIT-IRL-ROLL` | **KIT (Intuitive Robots Lab)** | Germany | `Rolling` | **1. Professor Only** | 0–2 | CV & transcripts to `irl-application@lists.kit.edu` ([irl.iar.kit.edu](https://www.irl.iar.kit.edu/)). |
+
 ---
 
 ## Tier-4 `Skip` Calls (For Reference Only)
