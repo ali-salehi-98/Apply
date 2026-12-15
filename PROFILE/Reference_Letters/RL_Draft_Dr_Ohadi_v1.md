@@ -16,7 +16,7 @@ Later in the project, Ali built a Python and OpenCV target-tracking module to fe
 
 Working with Ali over an extended thesis timeline gave me a clear view of how he handles independent research. He is consistent, receptive to technical critique, and steady under multi-part engineering problems. Between meetings, he used each two-week cycle to test alternatives and resolve bottlenecks in simulation.
 
-I strongly recommend Mr. Ali Salehi for a funded PhD position in your group. Please feel free to contact me if you need any further information.
+I strongly recommend Mr. Ali Salehi for a PhD position in your group. Please feel free to contact me if you need any further information.
 
 Yours sincerely,
 
