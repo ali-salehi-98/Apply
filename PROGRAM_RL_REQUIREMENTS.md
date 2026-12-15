@@ -78,6 +78,7 @@ Tracks every active program from `APPLY_TODO.md` using exactly **3 modes**:
 | `#DE-BONN-HRL-ROLL` | **Univ. of Bonn (HRL)** | Germany | `Rolling` | **3. Hybrid** | 2 | Contact info for referees in portal ([hrl.uni-bonn.de/jobs/application](https://www.hrl.uni-bonn.de/jobs/application)). |
 | `#DE-FREIBURG-RLL-ROLL` | **Univ. of Freiburg (RLL)** | Germany | `Rolling` | **1. Professor Only** | 0–2 | Single PDF (CV, statement, transcripts) to `rl-apply@cs.uni-freiburg.de` ([rl.uni-freiburg.de](https://rl.uni-freiburg.de/)). |
 | `#DE-KIT-IRL-ROLL` | **KIT (Intuitive Robots Lab)** | Germany | `Rolling` | **1. Professor Only** | 0–2 | CV & transcripts to `irl-application@lists.kit.edu` ([irl.iar.kit.edu](https://www.irl.iar.kit.edu/)). |
+| `#DE-DKFZ-IMSY-ROLL` | **DKFZ / Heidelberg (IMSY)** | Germany | `Rolling` | **2. Self-Upload PDF** | 0–2 (if any) | Single PDF via email to `IMSY-jobs@dkfz.de` including reference letters (if any) + signed consent sheet ([dkfz.de/en/imsy/vacancies](https://www.dkfz.de/en/imsy/vacancies)). |
 
 ---
 
