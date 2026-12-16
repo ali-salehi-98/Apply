@@ -79,6 +79,10 @@ Tracks every active program from `APPLY_TODO.md` using exactly **3 modes**:
 | `#DE-FREIBURG-RLL-ROLL` | **Univ. of Freiburg (RLL)** | Germany | `Rolling` | **1. Professor Only** | 0–2 | Single PDF (CV, statement, transcripts) to `rl-apply@cs.uni-freiburg.de` ([rl.uni-freiburg.de](https://rl.uni-freiburg.de/)). |
 | `#DE-KIT-IRL-ROLL` | **KIT (Intuitive Robots Lab)** | Germany | `Rolling` | **1. Professor Only** | 0–2 | CV & transcripts to `irl-application@lists.kit.edu` ([irl.iar.kit.edu](https://www.irl.iar.kit.edu/)). |
 | `#DE-DKFZ-IMSY-ROLL` | **DKFZ / Heidelberg (IMSY)** | Germany | `Rolling` | **2. Self-Upload PDF** | 0–2 (if any) | Single PDF via email to `IMSY-jobs@dkfz.de` including reference letters (if any) + signed consent sheet ([dkfz.de/en/imsy/vacancies](https://www.dkfz.de/en/imsy/vacancies)). |
+| `#DE-TUBERLIN-HM-2512` | **TU Berlin (FG HM / IWF)** — *Ref. V-453/26* | Germany | `2026-12-25` | **2. Self-Upload** | 0–2 (optional) | Standard TU Berlin dossier (CV, cover letter, certificates; references optional/on request) ([jobs.tu-berlin.de](https://www.jobs.tu-berlin.de/)). |
+| `#DE-LEIPZIG-SCADS-3112` | **Leipzig Univ. / ScaDS.AI** — *Structure-Aware ML* | Germany | `2026-12-31` | **2. Self-Upload** | 0–2 (optional) | Direct email to `xiaowei.xu@uni-leipzig.de` (CV, motivation, transcripts) ([scads.ai](https://scads.ai/)). |
+| `#DE-MUENSTER-CIM-0105` | **Univ. of Münster** — *CiM-IMPRS Graduate School* | Germany | `2027-05-01` | **1. Professor Only** | 2 | Online portal emails referees directly; opens March 2027 ([uni-muenster.de/CiM-IMPRS](https://www.uni-muenster.de/CiM-IMPRS/)). |
+| `#DE-ULM-MRM-ROLL` | **Ulm Univ. (MRM)** — *Data-Driven Control & Robotics* | Germany | `Rolling` | **3. Hybrid** | 2 | Direct email/unsolicited application to `thomas.beckers@uni-ulm.de` with CV, transcripts, motivation & references ([uni-ulm.de/in/mrm](https://www.uni-ulm.de/in/mrm/stellenangebote/)). |
 
 ---
 
